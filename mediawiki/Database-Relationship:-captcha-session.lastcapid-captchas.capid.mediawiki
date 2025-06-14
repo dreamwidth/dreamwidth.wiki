@@ -1,6 +1,0 @@
-{{Database Relationship
-|From table=captcha_session
-|To table=captchas
-|From field=lastcapid
-|To field=capid
-|Type=Foreign key}}

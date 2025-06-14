@@ -1,6 +1,0 @@
-{{Database Relationship
-|From table=reluser2
-|To table=user
-|From field=targetid
-|To field=userid
-|Type=Foreign key}}

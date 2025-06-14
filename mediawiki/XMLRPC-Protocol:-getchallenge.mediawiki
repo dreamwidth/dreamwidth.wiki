@@ -1,1 +1,0 @@
-#REDIRECT [[XML-RPC_Protocol_Method:_getchallenge]]

@@ -1,5 +1,0 @@
-{{MoreInfo}}
-
-This script checks to see if a user is a friend of another user. It uses the [[Database_Table:_reluser2|reluser2 table]].
-
-[[Category: Scripts]]

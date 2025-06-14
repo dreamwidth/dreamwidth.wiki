@@ -1,1 +1,0 @@
-#REDIRECT [[Routing and Template Cookbook: Find the handler for a URL]]

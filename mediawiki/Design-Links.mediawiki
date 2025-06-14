@@ -1,7 +1,0 @@
-<div class="notebox">[[Design]] Pages
-
-* [[Design Philosophy]]
-* [[Design Personas]]
-* [[Spec Template]]
-* [[Visual Interaction Vocabulary]]
-* [[:Category: Design specs]]</div>

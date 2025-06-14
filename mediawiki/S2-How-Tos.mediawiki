@@ -1,3 +1,0 @@
-* [http://style-system.dreamwidth.org/10201.html Stop comment indenting after a certain depth] by <dwuser>mmmag</dwuser>
-
-[[Category: S2]]

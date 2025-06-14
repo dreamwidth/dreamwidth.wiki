@@ -1,6 +1,0 @@
-{{Database Relationship
-|From table=cprod
-|To table=cprodlist
-|From field=cprodid
-|To field=cprodid
-|Type=Foreign key}}

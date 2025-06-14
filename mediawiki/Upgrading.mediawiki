@@ -1,5 +1,0 @@
-This page lists how to upgrade your Dreamwidth installation to different data versions.
-
-* [[Upgrading/Data_Version_9|Data Version 9]]
-
-[[Category: Production]]

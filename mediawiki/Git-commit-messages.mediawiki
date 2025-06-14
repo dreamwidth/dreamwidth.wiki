@@ -1,1 +1,0 @@
-#REDIRECT [[Git_How_To#How_to_write_a_good_commit_message]]

@@ -1,4 +1,0 @@
-{{#ask:[[Category:Database Relationships]]|format=ul|limit=1000}}
-
-[[Category: Development]]
-[[Category: Database Relationships]]

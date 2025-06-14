@@ -1,6 +1,0 @@
-{{Database Relationship
-|From table=log2
-|To table=user
-|From field=journalid
-|To field=userid
-|Type=Foreign key}}

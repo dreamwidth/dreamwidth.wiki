@@ -1,1 +1,0 @@
-An example of the Core1 editing interface.

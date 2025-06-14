@@ -1,7 +1,0 @@
-= Expressive Winter =
-
-== Pros ==
-
-== Cons ==
-
-[[Category: Styles Pros and Cons|Expressive Winter]]

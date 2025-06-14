@@ -1,2 +1,0 @@
-* I know there's a BBEdit command line tool as well; I don't know if it really saves any time to use it on Dreamhack.
-** I'm sure what you're referring to or why. Can you elaborate? [[User:Pauamma|Pauamma]] 13:53, 28 April 2011 (PDT)

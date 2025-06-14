@@ -1,9 +1,0 @@
-= Disjointed =
-
-== Pros ==
-Unique (as far as I know) look. -[[User:Cheyinka|Cheyinka]] 03:49, 23 August 2009 (UTC)
-
-== Cons ==
-Difficult to customize; uses tables for everything. Also, by default, the userpics don't show on the recent entries page. -[[User:Cheyinka|Cheyinka]] 03:49, 23 August 2009 (UTC)
-
-[[Category: Styles Pros and Cons|Disjointed]]

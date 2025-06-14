@@ -1,7 +1,0 @@
-You can use [http://docs.jquery.com/Qunit Qunit] and [http://sinonjs.org/qunit/ Sinon] for automated testing of your JS front-end code using jQuery and jQuery UI (the JS libraries we use for new UI development). There are some sample tests in [https://github.com/dreamwidth/dw-free/blob/develop/views/dev/tests/ the views/dev/test/ directory]. The Qunit and Sinon code itself lives in [https://github.com/dreamwidth/dw-free/blob/develop/htdocs/js/tests/ the htdocs/js/tests/ directory]. There's some additional Dreamwidth-specific glue in [https://github.com/dreamwidth/dw-free/blob/develop/cgi-bin/DW/Controller/Dev.pm DW::Controller::Dev].
-
-For automated testing of back-end components, see [[Dev Testing]].
-
-{{MoreInfo}}
-[[Category: Development]]
-[[Category: Testing]]
