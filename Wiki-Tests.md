@@ -1,1 +1,0 @@
-These pages are used to test different wiki features.

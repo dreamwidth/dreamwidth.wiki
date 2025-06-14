@@ -1,1 +1,0 @@
-"I believe in Dreamwidth" sky icon by <ljuser>ediblestars</ljuser>

@@ -1,1 +1,0 @@
-Tabs can be changed into spaces in Edit / Preferences / Editor by selecting the "insert spaces instead of tabs" tickbox.

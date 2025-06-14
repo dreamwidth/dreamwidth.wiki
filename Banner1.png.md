@@ -1,1 +1,0 @@
-"Social content with dimension" banner by <ljuser>ediblestars</ljuser>

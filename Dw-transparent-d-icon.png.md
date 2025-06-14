@@ -1,1 +1,0 @@
-Transparent Dreamwidth "d" for use on any colour background, by me, <dwuser>sophie</dwuser>.

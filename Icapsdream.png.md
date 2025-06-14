@@ -1,1 +1,0 @@
-I dream, by <ljuser>folk</ljuser>

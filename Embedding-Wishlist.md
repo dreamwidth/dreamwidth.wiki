@@ -1,1 +1,0 @@
-- http://community.livejournal.com/suggestions/847906.html - Allow access to the content of your LiveJournal through JSON, so people can embed it in their web sites through JavaScript.

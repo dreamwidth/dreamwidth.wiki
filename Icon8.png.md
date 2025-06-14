@@ -1,1 +1,0 @@
-"I believe in Dreamwidth" circle icon by <ljuser>ediblestars</ljuser>

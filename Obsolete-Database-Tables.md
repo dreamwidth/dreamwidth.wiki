@@ -1,1 +1,0 @@
-These database tables are obsolete.  They have been replaced by other tables and are only around for legacy data.  They should be removed - see [bug 1710](http://bugs.dwscoalition.org/show_bug.cgi?id=1710)

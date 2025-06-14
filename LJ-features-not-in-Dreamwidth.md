@@ -1,1 +1,0 @@
-This page was out of date: the current list is at http://www.dreamwidth.org/support/faqbrowse?faqid=131 and it's easier to keep it in just one place.

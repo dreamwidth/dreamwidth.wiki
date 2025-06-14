@@ -1,1 +1,0 @@
-Dare to be You, by <dwuser>hatman</dwuser>

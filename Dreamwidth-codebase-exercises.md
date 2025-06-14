@@ -1,4 +1,0 @@
-- [Make a simple static page](Make a simple static page)
-- [Make all usernames display backwards](Make all usernames display backwards)
-- [Make a page that displays the users/communities/feeds in a user's network](Make a page that displays the users/communities/feeds in a user's network)
-- [Add number of subscribers to the Account Stats widget on the home page](Add number of subscribers to the Account Stats widget on the home page)

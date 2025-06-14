@@ -1,1 +1,0 @@
-House of hEll Coat of Arms, by <dwuser>tajasel</dwuser>

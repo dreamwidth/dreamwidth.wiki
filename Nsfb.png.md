@@ -1,3 +1,0 @@
-Icon title, by <dwuser>zarhooie</dwuser>
-
-Warning: #dw is not only occasionally NSFW, it's occasionally Not Safe For Brain...

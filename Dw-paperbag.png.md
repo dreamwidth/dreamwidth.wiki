@@ -1,1 +1,0 @@
-Icon by <dwuser>piranha</dwuser>: a crumpled brown paper bag bearing the Dreamwidth 'D' logo

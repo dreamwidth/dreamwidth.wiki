@@ -1,1 +1,0 @@
-These pages are all about draft FAQs for the styles system.

@@ -1,1 +1,0 @@
-Dare to dream, by <ljuser>siliconshaman</ljuser>

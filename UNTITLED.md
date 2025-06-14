@@ -1,1 +1,0 @@
-Dummy article used by [Extension:SQFT_SimpleForms](http://www.mediawiki.org/wiki/Extension:SemanticQueryFormTool)

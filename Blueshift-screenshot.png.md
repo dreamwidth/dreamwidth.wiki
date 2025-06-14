@@ -1,1 +1,0 @@
-A screenshot of the [Blueshift Site Scheme](Blueshift Site Scheme).

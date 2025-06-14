@@ -1,1 +1,0 @@
-I dream of Dreamwidth, by <ljuser>folk</ljuser>

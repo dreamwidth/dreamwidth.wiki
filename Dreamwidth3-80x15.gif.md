@@ -1,1 +1,0 @@
-Dreamwidth: Badge VI by <ljuser>xaea</ljuser>

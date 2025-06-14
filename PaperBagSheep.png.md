@@ -1,1 +1,0 @@
-Paper Bag, by <dwuser>hatman</dwuser> Dreamsheep by <dwuser>helens78</dwuser>.

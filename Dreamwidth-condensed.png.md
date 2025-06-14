@@ -1,1 +1,0 @@
-Dreamwidth(Condensed), by <ljuser>blue_meridian</ljuser>

@@ -1,1 +1,0 @@
-[Dwump](http://bitbucket.org/foxfirefey/dwump) is a Python program designed to download and archive all of a user's data, such as entries, comments, profile information, etc.  Dwump is a refactoring of LJDump.

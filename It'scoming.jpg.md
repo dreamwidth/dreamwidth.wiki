@@ -1,1 +1,0 @@
-It's coming, by <ljuser>folk</ljuser>

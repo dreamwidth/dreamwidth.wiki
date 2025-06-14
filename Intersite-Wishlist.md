@@ -1,1 +1,0 @@
-- http://community.livejournal.com/suggestions/885584.html - Robots.txt should be customizable so as to allow users to permit/forbid indexing by specific sites or limit the indexing of only certain types of content, rather than the current all-or-nothing option provided by LJ.

@@ -1,1 +1,0 @@
-Icons for the [ Antispam Team](Project_Teams#Antispam_Team ).

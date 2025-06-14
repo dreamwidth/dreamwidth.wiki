@@ -1,1 +1,0 @@
-Dreamwidth texture 1, by <dwuser>oxoniensis</dwuser>

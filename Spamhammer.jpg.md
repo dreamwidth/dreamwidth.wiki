@@ -1,1 +1,0 @@
-A dreamsheep holding a hammer, captioned "Dreamwidth Antispam"; userpic by <dwuser>rydra_wong</dwuser> from the dreamsheep base by <dwuser>helens78</dwuser>.

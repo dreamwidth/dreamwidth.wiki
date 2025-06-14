@@ -1,1 +1,0 @@
-Dreamwidth(willingRace), by <ljuser>blue_meridian</ljuser>

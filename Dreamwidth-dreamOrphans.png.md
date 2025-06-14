@@ -1,1 +1,0 @@
-Dreamwidth(dreamOrphans), by <ljuser>blue_meridian</ljuser>

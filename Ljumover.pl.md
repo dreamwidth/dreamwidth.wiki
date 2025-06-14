@@ -1,1 +1,0 @@
-This script performs mass user-move operations between various clusters. It uses the [clustermove_inprogress table](Database_Table:_clustermove_inprogress).

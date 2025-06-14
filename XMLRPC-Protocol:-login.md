@@ -1,1 +1,0 @@
-<div class="warnbox">This article should be deleted, according to noted authority 'mcfnord'.  A Wiki admin needs to review this request and either delete the page (and clean up links going to it), or remove this box if the page should stay.<br><br><font size="-1"><center>This box was added on  , .</center></font></div>

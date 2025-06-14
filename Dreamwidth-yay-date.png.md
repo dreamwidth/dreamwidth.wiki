@@ -1,1 +1,0 @@
-Dreamwidth: yay April 30th, by <ljuser>lauralaitaine</ljuser>

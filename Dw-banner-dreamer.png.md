@@ -1,1 +1,0 @@
-Dreamwidth Dreamer, by <ljuser>baggyeyes</ljuser>

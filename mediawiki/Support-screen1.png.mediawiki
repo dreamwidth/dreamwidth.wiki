@@ -1,1 +1,0 @@
-This screen shows the first screen users would see when they clicked on the "Support" link.

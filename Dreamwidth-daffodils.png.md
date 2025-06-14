@@ -1,1 +1,0 @@
-Daffodils, by <dwuser>oxoniensis</dwuser>

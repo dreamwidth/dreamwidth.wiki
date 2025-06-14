@@ -1,2 +1,0 @@
-- [Template:Database Relationship](Template:Database Relationship)
-- [:Category:Database Relationships](:Category:Database Relationships)

@@ -1,1 +1,0 @@
-`schwartz_buildup` just lists the various names and counts of jobs in the queue, by echoing a SQL query into the `ljdb` command. It's available (although maybe in a broken state) from <https://bitbucket.org/anall/dwdev-tools/src/cac662a4fdf4bd88e1031810457de01ee50091fa/bin/schwartz_buildup?at=default>.

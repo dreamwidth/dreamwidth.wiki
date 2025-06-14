@@ -1,1 +1,0 @@
-The graphical structure for the Tabula Rasa style and descendents, including Basic Boxes, Blanket, Boxes and Borders, Brittle, ColorSide, Crossroads, Fluid Measure, Funky Circles, Modish, Refried Tablet, Stepping Stones, Tranquility III.  Graphic made by <dwuser>chagrined</dwuser>.

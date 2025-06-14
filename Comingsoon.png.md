@@ -1,1 +1,0 @@
-Coming Soon1, by <ljuser>folk</ljuser>

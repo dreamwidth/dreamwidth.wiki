@@ -1,1 +1,0 @@
-It's coming: red on black, by <ljuser>folk</ljuser>

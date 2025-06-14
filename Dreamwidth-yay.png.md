@@ -1,1 +1,0 @@
-Dreamwdith: yay, by <ljuser>lauralaitaine</ljuser>

@@ -1,1 +1,0 @@
-A screenshot of the [Celerity Site Scheme](Celerity Site Scheme).

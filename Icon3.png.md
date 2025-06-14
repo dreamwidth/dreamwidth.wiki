@@ -1,1 +1,0 @@
-"Social content with dimension" red icon by <ljuser>ediblestars</ljuser>

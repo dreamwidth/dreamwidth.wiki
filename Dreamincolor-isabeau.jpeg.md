@@ -1,1 +1,0 @@
-Dream in color, by <ljuser>isabeau</ljuser>

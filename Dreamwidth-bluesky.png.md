@@ -1,1 +1,0 @@
-Blue sky, by <dwuser>oxoniensis</dwuser>

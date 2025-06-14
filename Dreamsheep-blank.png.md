@@ -1,1 +1,0 @@
-Dreamsheep Blank, by <dwuser>helens78</dwuser> (Fill in your preferred wool color!)

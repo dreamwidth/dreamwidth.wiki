@@ -1,1 +1,0 @@
-"Open source, open operations, open expression" banner by <ljuser>ediblestars</ljuser>

@@ -1,1 +1,0 @@
-OOO, SHINY! by <dwuser>hatman</dwuser> (based on Basic dreamwidth icon, by <ljuser>lauralaitaine</ljuser>)

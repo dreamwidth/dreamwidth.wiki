@@ -1,1 +1,0 @@
-To boldly go..., by <ljuser>helkamaria</ljuser>

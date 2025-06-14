@@ -1,1 +1,0 @@
-The graphical structure for the Bases style.  Graphic made by <dwuser>chagrined</dwuser>.

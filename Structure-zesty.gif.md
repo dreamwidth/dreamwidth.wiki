@@ -1,1 +1,0 @@
-The graphical structure for the Zesty style.  Graphic made by <dwuser>chagrined</dwuser>.

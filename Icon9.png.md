@@ -1,1 +1,0 @@
-"I believe in Dreamwidth" by <ljuser>ediblestars</ljuser>

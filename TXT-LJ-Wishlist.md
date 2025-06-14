@@ -1,3 +1,0 @@
-- http://community.livejournal.com/suggestions/850725.html - TXT-LJ could place messages received within a few seconds of each other in the same post, to reverse splitting of messages by mobile service providers. No in-depth discussion, but concerns that (a) these messages sometimes appear out of order, and (b) the 160-char limit is a function of SMS, not LJ.
-
-- http://dw-coolhunters.dreamwidth.org/473.html?thread=4057 - It's hardly documented at LJ, but you can text "Lazy {word(s) you are wanting to research}" to the TXTLJ number and it will automatically post a wiki on the desired subject to a private post in your journal.

@@ -1,1 +1,0 @@
-Banner Dreamwidth(Felt), by <ljuser>blue_meridian</ljuser>

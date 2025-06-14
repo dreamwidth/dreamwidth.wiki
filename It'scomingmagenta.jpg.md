@@ -1,1 +1,0 @@
-Icon title, by <ljuser>folk</ljuser>

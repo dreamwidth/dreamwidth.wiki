@@ -1,1 +1,0 @@
-Everybody Dreams, by <dwuser>hatman</dwuser>

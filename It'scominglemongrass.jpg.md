@@ -1,1 +1,0 @@
-It's coming: the Michelle Obama lemongrass inaugural outfit icon, by <ljuser>folk</ljuser>

@@ -1,1 +1,0 @@
-Dreamwidth "d", by me, <dwuser>sophie</dwuser>.

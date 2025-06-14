@@ -1,1 +1,0 @@
-nangangarap ako, by <ljuser>folk</ljuser>
