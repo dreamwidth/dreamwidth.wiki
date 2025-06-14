@@ -1,0 +1,12 @@
+{{Database Table|name=comm_promo_list|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE comm_promo_list (
+    journalid INT UNSIGNED NOT NULL,
+    r_start INT UNSIGNED NOT NULL,
+    r_end INT UNSIGNED NOT NULL,
+
+    INDEX (r_start)
+)
+</source>
+{{Database Table Footer}}

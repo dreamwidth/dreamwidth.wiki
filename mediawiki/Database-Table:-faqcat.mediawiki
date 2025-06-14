@@ -1,0 +1,12 @@
+{{Database Table|name=faqcat|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE faqcat (
+    faqcat varchar(20) NOT NULL default '',
+    faqcatname varchar(100) default NULL,
+    catorder int(11) default '50',
+
+    PRIMARY KEY  (faqcat)
+)
+</source>
+{{Database Table Footer}}

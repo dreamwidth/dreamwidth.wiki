@@ -1,0 +1,13 @@
+{{Database Table|name=ratelist|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE ratelist (
+    rlid TINYINT UNSIGNED NOT NULL AUTO_INCREMENT,
+    name  varchar(50) not null,
+    des varchar(255) not null,
+
+    PRIMARY KEY (rlid),
+    UNIQUE KEY (name)
+)
+</source>
+{{Database Table Footer}}

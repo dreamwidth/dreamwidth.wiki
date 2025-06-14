@@ -1,0 +1,188 @@
+For general information on editing a wiki, see the [http://meta.wikimedia.org/wiki/Help:Editing MediaWiki manual] and this [http://upload.wikimedia.org/wikipedia/meta/5/56/Wiki-refcard.png Wiki Reference Card].  
+
+There are also some specific features to editing this wiki, such as: [[#Source highlighting|source highlighting]], [[#Linking to LJ and LJ clone users|linking to LJ and LJ clone users]] and [[#Linking to Gists on Github|linking to Gists on GitHub]].
+
+==Navigating the site==
+
+You can search for one or several words in the Search Box.
+
+You can see a list of all pages [[Special:Allpages|alphabetically]] or by [[Special:Popularpages|popularity]].
+
+You can also see a list of all categories [[Special:Categories|alphabetically]] or by [[Special:Mostlinkedcategories|size]].
+
+==Editing Help==
+
+=== Creating Pages and Categories === 
+
+To create a page, simply type its name in the Search box. This will link you to a page saying it doesn't exist. There, you'll see the following sentence: "You can create this page." Click on it. Enter text in the box.
+
+To create a category, simply insert a link to this category in a page. Like this: <nowiki>[[Category:category name]]</nowiki>. If this category doesn't already exist, it will be created automatically.
+
+To create a subcategory:
+* first create the subcategory by linking your page to it: <nowiki>[[Category:subcategory name]]</nowiki>
+* then go the new subcategory page: <nowiki>http://wiki.dwscoalition.org/notes/Category:subcategory name</nowiki>
+* click on edit and add a link to the category you want it to be a part of: <nowiki>[[Category:category name]]</nowiki>
+
+=== Formatting Text === 
+
+<em>italicize text</em> by using &lt;em&gt;: &lt;em&gt;italicized text&lt;/em&gt;
+
+<strong>bold text</strong> by using &lt;strong&gt;: &lt;strong&gt;bold text&lt;/strong&gt;
+
+&lt;nowiki&gt; text without wikification&lt;/nowiki&gt; will not wikify the text put between the two tags.
+
+Click on 'Enter' twice to start a new line.
+
+=== Indenting Text ===
+
+<nowiki>:</nowiki> will create an indent. Add a <nowiki>:</nowiki> sign to increase the indentation. For example:
+
+: <nowiki>:</nowiki> First level of indentation
+:: <nowiki>::</nowiki> Second level of indentation
+::: <nowiki>:::</nowiki> Third level of indentation
+:: <nowiki>::</nowiki> Second level of indentation again
+
+This is particularly useful in Discussion pages.
+
+
+=== Creating Sections in a Page === 
+
+<nowiki>= Section =</nowiki> will create a section.
+
+<nowiki>== Subsection ==</nowiki> will create a subsection.
+
+<nowiki>=== Sub-subsection ===</nowiki> will create a sub-subsection.
+
+Etc, etc.
+
+=== Making Lists === 
+
+<nowiki>*</nowiki> will create a list with dots. Add a <nowiki>*</nowiki> sign for each sublevel. For example:
+
+* <nowiki>*</nowiki> Main level
+** <nowiki>**</nowiki> Sublevel
+*** <nowiki>***</nowiki> Sub-sublevel
+** <nowiki>**</nowiki> Sublevel again
+
+
+<nowiki>#</nowiki> will create a numbered list. Add a <nowiki>#</nowiki> sign for each sublevel. For example:
+
+# <nowiki>#</nowiki> Main level 
+## <nowiki>##</nowiki> Sublevel 
+### <nowiki>###</nowiki> Sub-sublevel
+## <nowiki>##</nowiki> Sublevel again
+
+
+=== Making Links ===
+
+==== Links to  a section of the page you're viewing ====
+
+<nowiki>[[#section name|text]]</nowiki> is an internal link to the [[#section|section]] of the page you're editing.
+
+==== Links to other pages on the Wiki ====
+
+<nowiki>[[page name|text]]</nowiki>
+
+==== Links to a category page on the Wiki ====
+
+<nowiki>[[:Category:category name|text]]</nowiki>
+
+==== Links to other external pages ====
+
+<nowiki>[http://www.google.com/ Google]</nowiki> is an external link to [http://www.google.com/ Google].
+
+=== Categorizing === 
+
+<nowiki>[[Category:category name]]</nowiki> will link the page to a category. If this category doesn't already exist, it will be created automatically.
+
+
+=== Creating Redirects ===
+
+First, [[#Creating Pages and Categories|create the page]] you want to redirect your article to. Then move the content of the old page to the new one. Finally, edit the old page to add the redirect: <nowiki>#REDIRECT [[pagename]]</nowiki> or <nowiki>#redirect [[pagename]]</nowiki>
+
+N.B. Extra text after the #REDIRECT command is ignored but category-tags are ''not'' ignored.
+
+=== Uploading Images === 
+
+#Go to [[Special:Upload]].
+#Browse to find your file.
+#Enter the name and extension you want it to have on Wiki in 'Destination filename'. For example: wiki.png
+#Enter a description in 'Summary'.
+#Click on 'Upload File".
+
+You can see the list of all uploaded files on [[Special:Imagelist]].
+
+
+=== Inserting Images ===
+
+<nowiki>[[Image:wikiname.png]]</nowiki> will insert an image into a page.
+
+<nowiki>[[Image:wikiname.png|thumb|caption]]</nowiki> will insert a thumbnail with a caption into a page.
+
+=== Signing Comments on Talk Pages ===
+
+Three <nowiki>~~~</nowiki> give your user name: [[User:Uniquewonders|uw]]
+
+Four  <nowiki>~~~~</nowiki> give your user name plus date/time: [[User:Uniquewonders|uw]] 07:27, 21 October 2006 (EDT)
+
+
+== Source highlighting ==
+
+You can highlight source by surrounding it with the <nowiki><syntaxhighlight></nowiki> tag:
+
+<pre><syntaxhighlight lang="perl">
+YOUR PERL SOURCE HERE
+</syntaxhighlight></pre>
+
+<pre><syntaxhighlight lang="html4strict">
+YOUR HTML SOURCE HERE
+</syntaxhighlight></pre>
+
+<pre><syntaxhighlight lang="s2">
+YOUR S2 SOURCE HERE
+</syntaxhighlight></pre>
+
+Are the three common ones.  Further instructions [http://www.mediawiki.org/wiki/Extension:SyntaxHighlight_GeSHi#Usage here].
+
+== Linking to Gists on Github ==
+
+You can use the number ID of a Gist to embed it on the wiki using this syntax:
+
+ <nowiki><gist>12345829</gist></nowiki>
+
+== Linking to DW, OpenID, LJ, and LJ clone users ==
+
+=== DW Links ===
+
+* <code><nowiki>&lt;dwuser&gt;exampleusername&lt;/dwuser&gt;</nowiki></code> will make <dwuser>exampleusername</dwuser>
+* <code><nowiki>&lt;dwcomm&gt;communityname&lt;/dwcomm&gt;</nowiki></code> will make <dwcomm>communityname</dwcomm>
+
+=== LJ Links ===
+
+* <code><nowiki>&lt;ljuser&gt;exampleusername&lt;/ljuser&gt;</nowiki></code> will make <ljuser>exampleusername</ljuser>
+* <code><nowiki>&lt;ljcomm&gt;communityname&lt;/ljcomm&gt;</nowiki></code> will make <ljcomm>communityname</ljcomm>
+* <code><nowiki>&lt;ljspon&gt;sponsored_comm&lt;/ljspon&gt;</nowiki></code> will make <ljspon>sponsored_comm</ljspon>
+* <code><nowiki>&lt;ljsyn&gt;syndicated_feed&lt;/ljsyn&gt;</nowiki></code> will make <ljsyn>syndicated_feed</ljsyn>
+* <code><nowiki>&lt;ljlink href="http://community.livejournal.com/communityname/21475.html"&gt;Link Text&lt;/ljlink&gt;</nowiki></code> will make <ljlink href="http://community.livejournal.com/communityname/21475.html">Link Text</ljlink>
+
+=== IJ Links ===
+
+* <code><nowiki>&lt;ijuser&gt;exampleusername&lt;/ijuser&gt;</nowiki></code> will make <ijuser>exampleusername</ijuser>
+* <code><nowiki>&lt;ijcomm&gt;communityname&lt;/ijcomm&gt;</nowiki></code> will make <ijcomm>communityname</ijcomm>
+
+=== JF Links ===
+
+* <code><nowiki>&lt;jfuser&gt;exampleusername&lt;/jfuser&gt;</nowiki></code> will make <jfuser>exampleusername</jfuser>
+* <code><nowiki>&lt;jfcomm&gt;communityname&lt;/jfcomm&gt;</nowiki></code> will make <jfcomm>communityname</jfcomm>
+
+=== Generic LJ Clone Links ===
+
+* <code><nowiki>&lt;genuser url="greatestjournal.com"&gt;gj_user&lt;/genuser&gt;</nowiki></code> will make <genuser url="greatestjournal.com">gj_user</genuser>
+* <code><nowiki>&lt;gencomm url="greatestjournal.com"&gt;gj_comm&lt;/gencomm&gt;</nowiki></code> will make <genuser url="greatestjournal.com">gj_comm</genuser>
+* <code><nowiki>&lt;gensyn url="greatestjournal.com"&gt;gj_syn&lt;/gensyn&gt;</nowiki></code> will make <gensyn url="greatestjournal.com">gj_syn</gensyn>
+
+=== OpenID Links ===
+
+* <code><nowiki>&lt;openid&gt;exampleusername.livejournal.com&lt;/openid&gt;</nowiki></code> will make <openid>exampleusername.livejournal.com</openid>
+
+[[Category: Wiki Management]]

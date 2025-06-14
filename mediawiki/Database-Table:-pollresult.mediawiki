@@ -1,0 +1,14 @@
+{{Database Table|name=pollresult|table type=global|repo=dw-free|removed=1|removed in=a907ed584e44}}
+Deprecated in favor of [[Database Table: pollresult2|pollresult2]] (clustered).
+= Definition =
+<source lang="sql">
+CREATE TABLE pollresult (
+  pollid int(10) unsigned NOT NULL default '0',
+  pollqid tinyint(3) unsigned NOT NULL default '0',
+  userid int(10) unsigned NOT NULL default '0',
+  value varchar(255) default NULL,
+  PRIMARY KEY  (pollid,pollqid,userid),
+  KEY (pollid,userid)
+)
+</source>
+{{Database Table Footer|removed=1}}

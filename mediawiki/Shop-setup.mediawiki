@@ -1,0 +1,7 @@
+Edit <code>$LJHOME/ext/local/etc/config-local.pl</code> (copy it first from <code>$LJHOME/etc/config-local.pl</code> if it doesn't already exist) to uncomment the variable <code>%SHOP</code>. Note that it's multiple lines to uncomment, but don't accidentally uncomment the <code>key =></code> line which ''is'' a comment.
+
+You will also need to install the CPAN module <code>Business::CreditCard</code> which is not checked for by checkconfig.pl and may not be installed.
+
+[[Category: Dreamwidth Installation]]
+[[Category: Development]]
+[[Category: Dreamhack]]

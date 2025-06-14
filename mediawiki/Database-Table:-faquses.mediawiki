@@ -1,0 +1,14 @@
+{{Database Table|name=faquses|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE faquses (
+    faqid MEDIUMINT UNSIGNED NOT NULL,
+    userid INT UNSIGNED NOT NULL,
+    dateview DATETIME NOT NULL,
+
+    PRIMARY KEY (userid, faqid),
+    KEY (faqid),
+    KEY (dateview)
+)
+</source>
+{{Database Table Footer}}

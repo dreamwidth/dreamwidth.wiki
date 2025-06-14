@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=user
+|To table=themelist
+|From field=themeid
+|To field=themeid
+|Type=Foreign key}}

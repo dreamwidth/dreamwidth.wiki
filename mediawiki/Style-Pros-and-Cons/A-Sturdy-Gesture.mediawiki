@@ -1,0 +1,11 @@
+= A Sturdy Gesture =
+
+== Pros ==
+
+Clear, uncluttered layout.
+
+Most functionality readily accessible.
+
+== Cons ==
+
+[[Category: Styles Pros and Cons|Sturdy Gesture]]

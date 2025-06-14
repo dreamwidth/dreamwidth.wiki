@@ -1,0 +1,16 @@
+== For [[Core2]] layouts ==
+
+To hide it from view, you can add this to your layout's [http://www.dreamwidth.org/customize/options?group=customcss Custom CSS]:
+
+<source lang="css">
+/* This removes the network link from the layout navigation */
+.module-navlinks .network {
+    display: none;
+}
+</source>
+
+== For [[Core1]] layouts and to remove it from the source ==
+
+You're going to have to edit your layers. TODO: Add more info on this.
+
+[[Category: Style Customize Howtos]]

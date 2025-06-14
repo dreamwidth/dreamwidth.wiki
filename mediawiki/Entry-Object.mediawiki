@@ -1,0 +1,135 @@
+[[Category: Development]]
+
+The two main objects the Dreamwidth source code uses are Entry and User. The Entry object stores information about a Dreamwidth post. Its definition resides in cgi-bin/LJ/Entry.pm and if you want to create a new object of this type you need to do so by calling LJ::Entry. I will summarize some of the important methods and attributes here.
+
+=Creating an Entry object=
+
+==Function: new==
+
+<source lang="perl">LJ::Entry->new($u, jitemid => $jitemid)</source>
+
+will return an Entry object. So will 
+
+<source lang="perl">LJ::Entry->new($u, ditemid => $ditemid)</source>
+
+provided that $u is the User object of the user this entry belongs to (in the case of communities, this is the community, not the poster) and $jitemid or $ditemid is the ID of an existing entry. 
+
+Please note that this can also create a 'zombie-entry' if the ID does not actually exist , so you need to make sure it is the correct one.
+
+==Function: new_from_url==
+
+Sometimes it is useful to just construct a new Entry object from the URL of the entry. This can be done by calling 
+
+<source lang="perl">LJ::Entry->new($uri)</source>
+
+where $uri is the URL of the entry.
+
+=Entry object functions=
+
+For the purpose of this section, $entry will always be our Entry object.
+
+==Function: ditemid==
+
+<source lang="perl">$entry->ditemid</source>
+
+returns the ditemid of that entry.
+
+==Function: jitemid==
+
+<source lang="perl">$entry->jitemid</source>
+
+returns the jitemid of that entry.
+
+==Function: user/userid==
+
+<source lang="perl">$entry->user</source>
+
+returns the User object of the account this entry was posted in, which is not necessarily the User object of the account this entry was posted by. For communities, the community's User object is returned.
+
+<source lang="perl">$entry->userid</source>
+
+just returns the user ID of that user.
+
+==Function: poster/posterid==
+
+<source lang="perl">$entry->poster</source>
+
+returns the User object of the account this entry was posted by, which is not necessarily the User object of the account this entry was posted in. 
+
+<source lang="perl">$entry->posterid</source>
+
+just returns the user ID of that user.
+
+==Function: reply_url==
+
+<source lang="perl">$entry->reply_url</source>
+
+returns the correct ?mode=reply URL of your entry.
+
+==Function: security==
+
+<source lang="perl">$entry->security</source>
+
+returns the security level of the entry as a string. This can be 'public', 'private', or 'usemask', which is members-only/access-locked in some way, including custom access filters.
+
+==Function: subject_html==
+
+<source lang="perl">$entry->subject_html</source>
+
+returns the entry's subject as a string with HTML tags. 
+
+==Function: subject_text==
+
+<source lang="perl">$entry->subject_html</source>
+
+returns the entry's subject as a plain-text string. 
+
+==Function: url==
+
+<source lang="perl">$entry->url</source>
+
+returns the permalink (the one without any arguments) to the entry.
+
+However, it can also be passed arguments. The most-often used are:
+
+<source lang="perl">$entry->url(mode => 'reply')</source>
+
+which returns the link to the ?mode=reply page, just as
+
+<source lang="perl">$entry->reply_url</source>
+
+does; and 
+
+<source lang="perl">$entry->url( anchor => "comments" )</source>
+
+which returns the link to the #comments anchor. 
+
+==Function: userpic==
+
+<source lang="perl">$entry->userpic</source>
+
+returns a LJ::Userpic object for this post, or undef if it was posted without an icon selected.
+
+==Function: valid==
+
+As it is possible to construct 'zombie-entries' with invalid item IDs, you can check whether an entry actually exists using
+
+<source lang="perl">$entry->valid</source>
+
+which will return either 1 or 0.
+
+==Function: visible_to==
+
+If you want to check whether an entry is visible to a user $remote, where $remote is an User object, you can do this with
+
+<source lang="perl">$entry->visible_to($remote)</source>
+
+which will return either 1 or 0.
+
+=Deleting an Entry Object=
+
+If you want to delete an entry, you can do this by calling
+
+<source lang="perl">LJ::Entry->delete_entry($u, $jitemid)</source>
+
+This can only be done using the jitemid of the entry, not with the ditemid. The function return 1 if it succeeded, else it returns 0.

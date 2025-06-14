@@ -1,0 +1,15 @@
+Dreamwidth is a fork of [http://www.livejournal.com/ LiveJournal].  More information can be found on [https://en.wikipedia.org/wiki/LiveJournal LJ's Wikipedia article].
+
+[[Dreamwidth changes from LJ]] lists some of the changes DW has made to the LJ codebase.
+
+== Features ==
+
+* Information last updated: [[site information updated::October, 28 2009]]
+{{Site LJ-based data limits}}
+* Uses the [[site codebase::LiveJournal]] codebase.
+* {{site icons offered|default=15|paid=30|max=199|max text=for paid account, the add-on space, and the maximum amount of loyalty userpics|default text=for the plus account}}
+* Free account creation is [[site free account creation::open]].
+* Yearly paid account costs anywhere from [[site paid account low::$25.00]] to [[site paid account high::$59.00]]  
+
+
+[[Category: LJ-based Services]]

@@ -1,0 +1,12 @@
+{{Database Table|name=s2categories|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE s2categories (
+    s2lid INT UNSIGNED NOT NULL,
+    kwid INT(10) UNSIGNED NOT NULL,
+    active TINYINT(1) UNSIGNED NOT NULL DEFAULT 1,
+
+    PRIMARY KEY (s2lid, kwid)
+)
+</source>
+{{Database Table Footer}}

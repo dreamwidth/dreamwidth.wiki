@@ -1,0 +1,13 @@
+{{Database Table|name=synitem|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE synitem (
+    userid  INT UNSIGNED NOT NULL,
+    item   CHAR(22),    # base64digest of rss $item
+    dateadd DATETIME NOT NULL,
+
+    INDEX (userid, item(3)),
+    INDEX (userid, dateadd)
+)
+</source>
+{{Database Table Footer}}

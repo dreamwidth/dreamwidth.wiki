@@ -1,0 +1,14 @@
+{{Database Table|name=logkwsum|table type=clustered|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE logkwsum (
+    journalid INT UNSIGNED NOT NULL,
+    kwid      INT UNSIGNED NOT NULL,
+    security  BIGINT UNSIGNED NOT NULL,
+    entryct   INT UNSIGNED NOT NULL DEFAULT 0,
+
+    PRIMARY KEY (journalid, kwid, security),
+    KEY (journalid, security)
+)
+</source>
+{{Database Table Footer}}

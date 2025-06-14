@@ -1,0 +1,22 @@
+{{Note|text=We now have a documentation category on zilla instead, so this page is deprecated. Instead, see [http://tinyurl.com/chl74f open documentation bugs] and [http://tinyurl.com/aezm57 all documentation bugs]}}
+
+Zilla items that are related to documentation. For easy reference for us doc types who get confused by excessive zilla-diving.
+
+==Site Copy==
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=57 Missing translation strings on out-of-box install]
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=121 Add basic flagging to the translation system]
+
+==User Doc==
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=111 FAQ word based IDs and tags]
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=113 Updates to FAQ backend]
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=115 FAQ variables not expanded consistently in FAQ titles (questions)]
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=118 Need _config-local.bml]
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=155 Allow FAQs to be created without a FAQ category]
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=287  FAQ <nowiki>[[username]]</nowiki> parameter needs to have the example username set]
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=303 faqcat system needs a frontend]
+
+==Server Doc==
+*[http://bugs.dwscoalition.org/show_bug.cgi?id=82 Document all parameters for sub-privs]
+
+
+[[Category: Obsolete]]

@@ -1,0 +1,75 @@
+{{Warn|text=This is a WIP, ignore this}}
+
+===Creating your fork===
+
+* not github (handled by bootstrap.pl?)
+<source>
+git clone git://github.com/dreamwidth/dw-free.git
+git flow init # say yes to everything
+git checkout develop
+git pull origin develop
+</source>
+
+* github
+# Set up github account (need link)
+# go to http://github.com/dreamwidth/dw-free
+# fork it!
+# git clone $ssh_url
+# git flow init # say yes to everything
+# git checkout develop
+# git pull origin develop
+
+
+===Starting a feature===
+{{Note|text=If you ever want to see them all, <source>git flow feature help</source> will show you a list of all subcommands}} <!-- git flow feature abcabc does the same thing but help is easier to remember -->
+
+
+<source>
+git flow feature start [name]
+</source>
+
+Edit files and save your changes.
+
+Commit the patch with the bug number and a clear description of what was changed. This will later on be publicly visible in the central dreamwidth repository, so be as descriptive as possible.
+
+<source>
+git commit -m "Bug 123. Change CSS class from .misspelled to .spelled-right"
+</source>
+
+===Making your feature public===
+
+<source>
+git flow feature publish [name]
+</source>
+
+===Creating a pull request===
+# Go to your feature branch on github. Something like https://github.com/[yourname]/dw-free/tree/feature/[featurename] (or go to your repo and select your feature branch from the dropdown -- need to describe clearly)
+# Click the "Pull Request" button
+# "Change Commits"
+# Change dreamwidth/dw-free @ master to dreamwidth/dw-free @ <strong>develop</strong>
+# Submit the pull request
+
+This sends in a request to the central DW repository to review and integrate your changes. It makes your changes available for review / discussion.
+
+Now, if you want to work on something else, you can start a new feature with "git flow feature start" (see above".
+
+NOTE: needs something about upgrading to the updated version of the code before submitting
+
+===Tweaking your pull request===
+Most pull requests will need to be further tweaked before the code can be integrated with the main repository. It might be something minor, like a typo, or something more major, like a security issue.
+
+in any case, this is an expected part of the process, so here's how to submit additional changes.
+
+{{Note|text=<source>git flow feature</source> will list all the features you're currently working on.}}
+
+# start working on your feature:
+<source>
+git flow feature checkout [name] 
+</source>
+# edit your files, save your changes
+# <source>git commit -am "Bug 123. Fix typo"</source>
+# git push
+
+That's it! Your pull request is automatically updated on github, and the reviewers and committers will be able to see your further changes
+
+===Updating your code===

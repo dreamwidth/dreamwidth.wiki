@@ -1,0 +1,6 @@
+
+== Layout Navigation ==
+
+* [[Removing the network from your style's pages list]]
+
+[[Category: Style Customize Howtos]]

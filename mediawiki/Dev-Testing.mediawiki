@@ -1,0 +1,1 @@
+Actually, it doesn't work for me unless I'm in $LJHOME/t. If I try to run prove from $LJHOME I get a "cannot detect source of t/[test]" error. [[User:Ryan|Ryan]] ([[User talk:Ryan|talk]]) 05:27, 11 September 2012 (UTC)

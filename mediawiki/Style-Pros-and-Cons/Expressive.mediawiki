@@ -1,0 +1,15 @@
+= Expressive =
+
+== Pros ==
+
+* VERY well classed for CSS purposes.
+* Supports 1-3 column layouts with sidebars on either side.
+* Feature powerhouse.
+
+== Cons ==
+
+* Sidebars completely inflexible--modules and ordering hard-coded in.
+* Pure CSS layouts--can only be tweaked if user knows CSS.
+* Some linkbar text cannot be altered.
+
+[[Category: Styles Pros and Cons|Expressive]]

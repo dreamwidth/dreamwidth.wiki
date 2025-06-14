@@ -1,0 +1,7 @@
+<includeonly><div class="warnbox"><b>Warning</b>: {{{text|Warning text here}}}</div></includeonly><noinclude>This template is used to call attention to warnings.  (See [[Template:Note]] for a more subtle way to box off asides.)  Specific notes can be added to the box through use of the "text" parameter.  Example use:
+
+ <nowiki>{{Warn|text=Warning!}}</nowiki>
+
+{{Warn|text=Things will break if you don't do this!}}
+
+[[Category: Templates]]</noinclude>

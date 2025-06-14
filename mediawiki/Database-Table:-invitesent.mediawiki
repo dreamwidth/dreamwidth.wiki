@@ -1,0 +1,15 @@
+{{Database Table|name=invitesent|table type=clustered|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE invitesent (
+    commid      INT(10) UNSIGNED NOT NULL,
+    userid      INT(10) UNSIGNED NOT NULL,
+    maintid     INT(10) UNSIGNED NOT NULL,
+    recvtime    INT(10) UNSIGNED NOT NULL,
+    status      ENUM('accepted', 'rejected', 'outstanding') NOT NULL,
+    args        VARCHAR(255),
+
+    PRIMARY KEY (commid, userid)
+)
+</source>
+{{Database Table Footer}}

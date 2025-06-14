@@ -1,0 +1,14 @@
+{{Database Table|name=commenturls|table type=global|repo=dw-free|removed=1|removed in=116bf9136f18}}
+= Definition =
+<source lang="sql">
+CREATE TABLE commenturls (
+    posterid int unsigned NOT NULL,
+    journalid int unsigned NOT NULL,
+    jtalkid mediumint unsigned NOT NULL,
+    timecreate int unsigned NOT NULL,
+    url varchar(255) NOT NULL,
+
+    INDEX (timecreate)
+)
+</source>
+{{Database Table Footer|removed=1}}

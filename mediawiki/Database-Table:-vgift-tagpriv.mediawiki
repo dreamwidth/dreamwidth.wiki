@@ -1,0 +1,13 @@
+{{Database Table|name=vgift_tagpriv|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE vgift_tagpriv (
+    tagid      INT UNSIGNED NOT NULL,
+    prlid      SMALLINT UNSIGNED NOT NULL,
+    arg        VARCHAR(40),
+
+    PRIMARY KEY (tagid, prlid, arg),
+    INDEX (tagid)
+)
+</source>
+{{Database Table Footer}}

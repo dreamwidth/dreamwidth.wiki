@@ -1,0 +1,3 @@
+== Access a class variable ==
+
+[[Category: S2 Cookbook]]

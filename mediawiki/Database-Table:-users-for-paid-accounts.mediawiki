@@ -1,0 +1,15 @@
+{{Database Table|name=users_for_paid_accounts|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE users_for_paid_accounts (
+    userid int unsigned not null,
+    time_inserted int unsigned not null default 0,
+    points int(5) unsigned not null default 0,
+    journaltype char(1) NOT NULL DEFAULT 'P',
+
+    PRIMARY KEY ( userid, time_inserted ),
+    INDEX ( time_inserted ),
+    INDEX ( journaltype )
+)
+</source>
+{{Database Table Footer}}

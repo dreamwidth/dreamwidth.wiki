@@ -1,0 +1,5 @@
+{{MoreInfo}}
+
+[[Ljbackup.pl]] is the [[Compatible clients|backup tool]] created by Livejournal. It uses the [[Database_Table:_clustermove_inprogress|clustermove_inprogress table]].
+
+[[Category: Scripts]]

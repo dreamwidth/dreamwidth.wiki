@@ -1,0 +1,16 @@
+{{Database Table|name=faq|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE faq (
+    faqid mediumint(8) unsigned NOT NULL auto_increment,
+    question text,
+    answer text,
+    sortorder int(11) default NULL,
+    faqcat varchar(20) default NULL,
+    lastmodtime datetime default NULL,
+    lastmoduserid int(10) unsigned NOT NULL default '0',
+
+    PRIMARY KEY  (faqid)
+)
+</source>
+{{Database Table Footer}}

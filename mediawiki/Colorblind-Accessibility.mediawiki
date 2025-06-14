@@ -1,0 +1,10 @@
+#REDIRECT [[Accessibility Testing#Color Blindness]]
+
+Color schemes should be accessible as possible to people with colorblindness.
+
+== Resources and Tools ==
+
+* [http://colorfilter.wickline.org/ Colorblind Web Page Filter]
+* [http://michelf.com/projects/sim-daltonism/ Sim Daltonism] -- A program for Mac OS X that simulates different kinds of color blindness.  While this can't
+
+[[Category: Accessibility]]

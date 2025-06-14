@@ -1,0 +1,12 @@
+{{Database Table|name=content_filter_data|table type=clustered|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE content_filter_data (
+  userid int(10) unsigned NOT NULL,
+  filterid int(10) unsigned NOT NULL,
+  data mediumblob NOT NULL,
+
+  PRIMARY KEY (userid,filterid)
+)
+</source>
+{{Database Table Footer}}

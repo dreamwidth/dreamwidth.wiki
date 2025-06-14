@@ -1,0 +1,15 @@
+{{Database Table|name=acctcode_request|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE acctcode_request (
+    reqid   INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    userid  INT UNSIGNED NOT NULL,
+    status ENUM('accepted','rejected', 'outstanding') NOT NULL DEFAULT 'outstanding',
+    reason VARCHAR(255),
+    timegenerate    INT UNSIGNED NOT NULL,
+    timeprocessed   INT UNSIGNED,
+
+    INDEX (userid)
+)
+</source>
+{{Database Table Footer}}

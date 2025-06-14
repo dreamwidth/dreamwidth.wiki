@@ -1,0 +1,8 @@
+Dreamwidth is currently in the process of moving away from [[BML]] and towards a system of routing that employs [http://template-toolkit.org/ Template Toolkit] for templates.
+
+More information on how to use this system can be found in:
+
+* [[Routing and Template Cookbook]]
+
+
+[[Category: Development]]

@@ -1,0 +1,17 @@
+{{Database Table|name=statushistory|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE statushistory (
+    userid    INT UNSIGNED NOT NULL,
+    adminid   INT UNSIGNED NOT NULL,
+    shtype    VARCHAR(20) NOT NULL,
+    shdate    TIMESTAMP NOT NULL,
+    notes     TEXT,
+
+    INDEX (userid, shdate),
+    INDEX (adminid, shdate),
+    INDEX (adminid, shtype, shdate),
+    INDEX (shtype, shdate)
+)
+</source>
+{{Database Table Footer}}

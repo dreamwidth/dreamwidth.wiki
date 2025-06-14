@@ -1,0 +1,12 @@
+{{Database Table|name=stats|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE stats (
+    statcat varchar(30) NOT NULL,
+    statkey varchar(150) NOT NULL,
+    statval int(10) unsigned NOT NULL,
+
+    UNIQUE KEY statcat_2 (statcat,statkey)
+)
+</source>
+{{Database Table Footer}}

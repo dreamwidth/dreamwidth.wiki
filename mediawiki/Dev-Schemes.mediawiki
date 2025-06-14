@@ -1,0 +1,11 @@
+The scheme files are located at:
+
+ %%DWHOME%%/cgi-bin/bml/scheme
+
+They have a suffix of <code>.look</code>.
+
+In BML pages, code like <code><?needlogin?></code> refers to a definition in a scheme file.  The definition will be like <code>NEEDLOGIN</code> in uppercase.
+
+A scheme can have a parent scheme, defined by <code>_parent=></code> at the beginning of the <code>.look</code> file.  Most schemes have as their parent <code>global.look</code>.
+
+[[Category: Obsolete]]

@@ -1,0 +1,2 @@
+==Semantic HTML==
+I presume this means only "use &lt;em> and &lt;strong> where applicable" and not "always use &lt;em> and &lt;strong>; never use &lt;i> and &lt;b>". Since not all text that is conventionally (italicised|bold-faced) is is (emphasised|strongly emphasised) (example: book titles and biological binomial names are often italicised, but not because they are emphasised), and using *only* &lt;em> and &lt;strong> would be *against* the idea of semantic HTML IMO. -- [[User:Pne|Pne]] 10:39, 2 February 2009 (UTC)

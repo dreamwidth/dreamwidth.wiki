@@ -1,0 +1,1 @@
+#REDIRECT [[Newbie_Guide:_How_To_in_Git]]

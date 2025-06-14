@@ -6,7 +6,7 @@ If you have any questions or problems with the wiki, visit the official communit
 
 If you're looking for something specific in the wiki, check out [ the Index](:Category:Index).
 
-# For Dreamwidth Users
+  1. For Dreamwidth Users
 
 New around here?
 - Visit [Dreamwidth.org](http://dreamwidth.org/). That's us!
@@ -16,7 +16,7 @@ New around here?
 
 If you use a blogging client, visit [Compatible clients](Compatible clients) for a list of clients compatible with Dreamwidth.
 
-# For Dreamwidth Volunteers
+  1. For Dreamwidth Volunteers
 
 Dreamwidth relies on our volunteers to help make the site better for everyone. Interested in helping out? We'd love to have you. No coding experience is required!
 
@@ -28,7 +28,7 @@ Dreamwidth relies on our volunteers to help make the site better for everyone. I
 
 Even if you're unable to volunteer, you can still help. Here's [101 Ways to Help Dreamwidth Grow](101 Ways to Help Dreamwidth Grow).
 
-# For Dreamwidth Developers
+  1. For Dreamwidth Developers
 
 Are you a developer and want to help improve Dreamwidth's code?
 

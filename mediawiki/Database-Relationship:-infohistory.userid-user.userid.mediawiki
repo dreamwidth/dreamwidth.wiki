@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=infohistory
+|To table=user
+|From field=userid
+|To field=userid
+|Type=Foreign key}}

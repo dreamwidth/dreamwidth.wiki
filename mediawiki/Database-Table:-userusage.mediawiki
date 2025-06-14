@@ -1,0 +1,15 @@
+{{Database Table|name=userusage|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE userusage (
+    userid INT UNSIGNED NOT NULL,
+    PRIMARY KEY (userid),
+    timecreate DATETIME NOT NULL,
+    timeupdate DATETIME,
+    timecheck DATETIME,
+    lastitemid INT UNSIGNED NOT NULL DEFAULT '0',
+
+    INDEX (timeupdate)
+)
+</source>
+{{Database Table Footer}}

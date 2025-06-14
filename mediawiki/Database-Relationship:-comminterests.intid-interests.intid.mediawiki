@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=comminterests
+|To table=interests
+|From field=intid
+|To field=intid
+|Type=Foreign key}}

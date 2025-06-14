@@ -1,0 +1,12 @@
+{{Database Table|name=s2stylelayers2|table type=clustered|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE s2stylelayers2 (
+    userid  INT UNSIGNED NOT NULL,
+    styleid INT UNSIGNED NOT NULL,
+    type ENUM('core','i18nc','layout','theme','i18n','user') NOT NULL,
+    PRIMARY KEY (userid, styleid, type),
+    s2lid INT UNSIGNED NOT NULL
+)
+</source>
+{{Database Table Footer}}

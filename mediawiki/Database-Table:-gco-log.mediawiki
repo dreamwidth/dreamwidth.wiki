@@ -1,0 +1,13 @@
+{{Database Table|name=gco_log|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE gco_log (
+    gcoid bigint unsigned not null,
+    ip varchar(15) not null,
+    transtime int unsigned not null,
+    req_content text not null,
+
+    index (gcoid)
+)
+</source>
+{{Database Table Footer}}

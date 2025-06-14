@@ -1,0 +1,3 @@
+In <code>ext/local/etc/config-private.pl</code> find OFFICIAL_JOURNALS and add <code>USERNAME => 1</code> to it, as per commented instructions. By default, posts to the account "news" (which you will have to create yourself) will be treated as announcements. (In order to interact with notifications, you're going to need to run the support-notify [[Workers|worker]].)
+
+[[Category:Dreamhack]]

@@ -1,0 +1,13 @@
+{{Database Table|name=talktext2|table type=clustered|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE talktext2 (
+    journalid INT UNSIGNED NOT NULL,
+    jtalkid INT UNSIGNED NOT NULL,
+    subject VARCHAR(100) DEFAULT NULL,
+    body TEXT,
+
+    PRIMARY KEY (journalid, jtalkid)
+) max_rows=100000000
+</source>
+{{Database Table Footer}}

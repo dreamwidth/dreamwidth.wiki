@@ -1,0 +1,17 @@
+{{Database Table|name=clustermove_inprogress|description=this table is used to track the transitions of users between clusters.|table type=global|repo=dw-free}}
+This table is used by the [[ljbackup.pl|ljbackup]] and [[ljumover.pl|ljumover]] daemons to track the transitions of users between clusters.
+= Definition =
+<source lang="sql">
+CREATE TABLE clustermove_inprogress (
+    userid      INT UNSIGNED NOT NULL,
+    locktime    INT UNSIGNED NOT NULL,
+    dstclust    SMALLINT UNSIGNED NOT NULL,
+    moverhost   INT UNSIGNED NOT NULL,
+    moverport   SMALLINT UNSIGNED NOT NULL,
+    moverinstance CHAR(22) NOT NULL, # base64ed MD5 hash
+
+    PRIMARY KEY (userid)
+)
+</source>
+moverinstance identifies an instance of the [[ljumover.pl|ljumover]] daemon.
+{{Database Table Footer}}

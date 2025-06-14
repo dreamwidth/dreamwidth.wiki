@@ -1,0 +1,11 @@
+{{Database Table|name=openid_external|table type=global|need desc=1|needs work=dropped|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE openid_external (
+    userid int(10) unsigned NOT NULL default '0',
+    url varchar(255) binary default NULL,
+
+    KEY userid (userid)
+)
+</source>
+{{Database Table Footer}}

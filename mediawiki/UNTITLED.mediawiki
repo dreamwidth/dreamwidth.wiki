@@ -1,0 +1,3 @@
+Dummy article used by [http://www.mediawiki.org/wiki/Extension:SemanticQueryFormTool Extension:SQFT_SimpleForms]
+
+[[Category: Obsolete]]

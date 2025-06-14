@@ -1,0 +1,129 @@
+{{Expand|text=We are expanding the content here!}}
+
+In addition to the entry stuff described in [[S2 CSS: Entry ids and classes]], these additional classes are found only on the entry page.  They mostly apply to the display of comments.
+
+The entry page has <tt>body.page-entry</tt> as its body class. 
+
+= Changes from normal entry classes =
+
+The bottom is a bit different from that described in [[S2 CSS: Entry ids and classes]]:
+
+== <tt>div.footer</tt> ==
+
+=== <tt>div.tag</tt> ===
+
+=== <tt>ul.entry-management-links</tt> ===
+
+=== <tt>hr.above-entry-interaction-links</tt> ===
+
+=== <tt>ul.entry-interaction-links</tt> ===
+
+=== <tt>hr.below-entry-interaction-links</tt> ===
+
+=== <tt>hr.below-reply-container</tt> ===
+
+= <tt>div#comments</tt> =
+
+has <tt>div.inner</tt>
+
+* '''Affects:''' The whole comments section of the page.  This is right under the <tt>div.entry-wrapper</tt>.
+
+== <tt>div.comment-thread</tt> ==
+
+* <tt>.comment-depth-odd</tt> -- An odd level comment in the thread.  Threads start at odd.
+* <tt>.comment-depth-even</tt> -- An even level comment in the thread.  Threads start at even.
+* <tt>.comment-depth-$N</tt> -- Where $N is the level depth of the comment.
+
+== <tt>div#cmt$N</tt> ===
+=
+$N stands for the number of the comments.  This isn't really all that useful for styling, it's more of a marker for browsers to be able to link to a certain comment.
+
+{{Warn|text=The inline style is going away!}}
+
+Has inline style of:
+
+ style='margin-left: 25px; margin-top: 5px'
+
+==== <tt>div.comment-wrapper</tt> ====
+
+Different classes:
+
+* <tt>.comment-wrapper-odd</tt> -- An odd numbered comment for comments on that level in the thread.
+* <tt>.comment-wrapper-even</tt> -- An even numbered comment for comments on that level in the thread.
+* <tt>.visible</tt> -- This comment is visible.
+* <tt>.deleted</tt> -- This comment is deleted.
+* <tt>.screened</tt> -- This comment is screened.
+* <tt>.poster-$USER </tt> -- This comment was made by $USER
+* <tt>.full</tt> 
+* <tt>.partial</tt>
+* <tt>.no-userpic</tt> -- This comment doesn't have an icon.
+* <tt>.has-userpic</tt> -- This comment has an icon.
+* <tt>.entry-author</tt> -- This comment was made by the entry's author.
+
+===== <tt>div.separator</tt>, with <tt>div.separator-before</tt> and <tt>div.separator-after</tt> =====
+
+These separator divs come before and after comment content.
+
+These divs have an <tt>.inner</tt> div, too.
+
+===== <tt>div.comment</tt> =====
+
+=== <tt>div.bottomcomment</tt> ===
+
+==== <tt>ul.entry-management-links</tt> ====
+
+==== <tt>ul.entry-interaction-links</tt> ====
+
+= Inside <tt>div.comment</tt> =
+
+has <tt>.inner</tt>
+
+{{Warn|text=Right now some things are not inside the inner div.}}
+
+== <tt>div.header</tt> ==
+
+=== <tt>div.comment-title</tt> ===
+
+=== <tt>span.datetime</tt> ===
+
+== <tt>div.contents</tt> ==
+
+has <tt>.inner</tt>
+
+=== <tt>div.userpic</tt> ===
+
+=== <tt>span.poster</tt> and <tt>span.comment-poster</tt> ===
+
+==== <tt>span.ljuser</tt> ====
+
+=== <tt>span.poster-ip</tt> ===
+
+Only shown to viewers.
+
+=== <tt>div.comment-content</tt> ===
+
+== <tt>div.footer</tt> ==
+
+has <tt>.inner</tt>
+
+=== <tt>span.multiform-checkbox</tt> ===
+
+=== <tt>ul.comment-management-links</tt> ===
+
+The links/buttons for managing comments: delete/screen/freeze/track/etc
+
+* <tt>li.link</tt>
+* <tt>li.delete_comment</tt>
+* <tt>li.screen_comment</tt>
+* <tt>li.freeze_thread</tt>
+* <tt>li.watch_thread</tt>
+
+=== <tt>ul.comment-interaction-links</tt> ===
+
+The text links to reply/parent/thread on a given topic
+
+* <tt>li.link</tt>
+* <tt>li.reply</tt>
+* <tt>li.thread</tt>
+
+[[Category: S2 CSS]]

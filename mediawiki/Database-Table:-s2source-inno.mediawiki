@@ -1,0 +1,10 @@
+{{Database Table|name=s2source_inno|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE s2source_inno (
+    s2lid INT UNSIGNED NOT NULL,
+    PRIMARY KEY (s2lid),
+    s2code MEDIUMBLOB
+) ENGINE=InnoDB
+</source>
+{{Database Table Footer}}

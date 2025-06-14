@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=logprop2
+|To table=log2
+|From field=jitemid
+|To field=jitemid
+|Type=Foreign key}}

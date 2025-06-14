@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=commenturls
+|To table=user
+|From field=posterid
+|To field=userid
+|Type=Foreign key}}
