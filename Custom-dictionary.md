@@ -1,0 +1,73 @@
+This project is Less Urgent now that modern browsers largely have integrated spellcheck.
+ However, any spellchecker maintained by the project should at least know the site's name.
+
+This page is for assembling a list of terms that should be included in DW's spellcheck dictionary but aren't. Don't bother trying to alphabetize, just stick your additions to the bottom of the list.
+
+- Dreamwidth
+- jQuery
+- Javascript
+- css
+- Tabula Rasa
+- Nouveau
+- Skittlish
+- UI
+- Frontend
+- cuttag
+- comms
+- OpenID
+- zesty
+- flist/dlist?
+- millennia
+- online
+- DWth
+- dwircle
+- fannish
+- fanac
+- fanfic
+- fic
+- vid
+- picspam
+- spellcheck
+- LiveJournal
+- username
+- Google
+- userbase
+- blogging
+- LJ
+- Wikipedia/Wiki
+- fandom
+- backend
+- stylesheet
+- ebook
+- USB
+- Zealand as in New Zealand
+- yay
+- cinephile
+- WIP
+- Contractions! all of them!
+- fangirl
+- fanboy
+- angsty
+- kinkmeme
+- classism
+- worldbuilding
+- crosspost/crossposting
+- kyriarchy
+- otherkin
+- therian
+- ubuntu
+- php
+- cisgender
+- transgender
+- transperson
+- cisnormative
+- heteronormative
+- transphobia
+- patchers
+- Marginless
+- Paletteable
+- Abstractia
+- DW
+- dreamwidth-dev
+- unsubscribe
+- unscreen

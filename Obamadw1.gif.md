@@ -1,0 +1,1 @@
+Obama Dreamwidth, by <ljuser>tzikeh</ljuser>

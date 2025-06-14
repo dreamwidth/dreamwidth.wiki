@@ -1,0 +1,1 @@
+These are tables in the DW database.  For more information, see [Database Tables](Database Tables).

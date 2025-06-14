@@ -1,0 +1,1 @@
+Dreamwidth Volunteer icon, by <dwuser>tajasel</dwuser>

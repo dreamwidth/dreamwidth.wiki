@@ -1,0 +1,1 @@
+This category contains pages documenting and describing the default styles CSS.  The main starter pages is [S2 CSS](S2 CSS)!

@@ -1,0 +1,1 @@
+A screenshot of the [Gradation Site Scheme](Gradation Site Scheme) in its horizonal form.

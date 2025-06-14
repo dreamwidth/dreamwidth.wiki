@@ -1,0 +1,1 @@
+This is the little icon in front of user names.

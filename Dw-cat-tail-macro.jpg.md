@@ -1,0 +1,1 @@
+Cat Tail Dreamwidth, by Sophie. [Original picture](http://www.flickr.com/photos/philipws/3105702625/) - note that I have no connection with the person who took this picture.

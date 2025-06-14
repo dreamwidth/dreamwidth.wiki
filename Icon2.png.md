@@ -1,0 +1,1 @@
+"Social content with dimension" candystriped icon variation by <ljuser>ediblestars</ljuser>

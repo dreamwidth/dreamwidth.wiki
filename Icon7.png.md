@@ -1,0 +1,1 @@
+"Open source, open operations, open expression" icon by <ljuser>ediblestars</ljuser>

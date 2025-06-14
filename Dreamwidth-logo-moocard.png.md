@@ -1,0 +1,1 @@
+This PNG is the correct size for a [Moo Minicard image](http://us.moo.com/products/minicards.html)

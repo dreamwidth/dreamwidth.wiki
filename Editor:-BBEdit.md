@@ -1,0 +1,1 @@
+- I know there's a BBEdit command line tool as well; I don't know if it really saves any time to use it on Dreamhack.

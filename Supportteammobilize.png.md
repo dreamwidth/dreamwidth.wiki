@@ -1,0 +1,1 @@
+Dark gray clouded night sky, with a Dreamwidth 'd' in a circle of light beamed onto the clouds a la the Batsignal. Caption: Support Team Mobilize! By <dwuser>stormy</dwuser>

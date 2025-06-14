@@ -1,0 +1,2 @@
+- http://community.livejournal.com/suggestions/910728.html -- Use Domain Aliases when forming links on journal views
+- Set cookies for the domain so that users can log in there and see friended entries, leave comments, etc

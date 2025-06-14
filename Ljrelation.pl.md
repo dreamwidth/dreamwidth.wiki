@@ -1,0 +1,1 @@
+This script checks to see if a user is a friend of another user. It uses the [reluser2 table](Database_Table:_reluser2).

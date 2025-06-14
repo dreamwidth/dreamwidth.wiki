@@ -1,0 +1,11 @@
+If you're familiar with open source contributing already and just need the basic details about how we work, here you go! If you're looking for a more in-depth walkthrough, check out [Dev Getting Started](Dev Getting Started) instead.
+
+- Development environment - you have two options
+  - [Apply for a Dreamhack](http://hack.dreamwidth.net/) - get a development environment with everything set up for you (preferred)
+  - [Dreamwidth Scratch Installation](Dreamwidth Scratch Installation) - set up a development environment from scratch (not recommended -- this is pretty much for masochists and completists, and the documentation is not that great)
+- [Git repository on GitHub](http://github.com/dreamwidth/) - the main parts of the code you will be interested in are in <tt>dw-free</tt>
+- [Issue tracker (GitHub Issues)](https://github.com/dreamwidth/dw-free/issues) - see also [Github Issues](Github Issues)
+- <dwcomm>changelog</dwcomm> - changelog community on Dreamwidth which automatically posts commits
+- [Further reading](Dev Getting Started#Further_reading) under Dev Getting Started
+- Don't forget your [contributor licensing agreement](CLA) - we'll need one of these from you before we can accept any contributions.
+- If you run into problems or want to ask a question, ask in the [#dreamwidth-dev](irc://irc.freenode.org/dreamwidth-dev) [IRC](IRC) channel, or in the <dwcomm>dw-dev</dwcomm> community.

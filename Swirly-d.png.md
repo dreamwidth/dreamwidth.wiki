@@ -1,0 +1,1 @@
+The swirly d from the logo.

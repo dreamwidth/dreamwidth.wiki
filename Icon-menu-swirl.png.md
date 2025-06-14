@@ -1,0 +1,1 @@
+The swirl used in Dreamwidth menus.

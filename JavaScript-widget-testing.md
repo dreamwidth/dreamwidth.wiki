@@ -1,0 +1,358 @@
+This page is for testing the accessibility  of various JavaScript widget sets. You can post comments about the tests you do on this page, or directly on [the dw_accessibility post](http://dw-accessibility.dreamwidth.org/11510.html).
+
+Write about what works for you with these tests and what doesn't. Are they meaningful given your accessibility needs? Are they helpful? Are they usable?  Difficult or intuitive?
+
+Once you've done your tests, either comment on [the dw_accessibility post](http://dw-accessibility.dreamwidth.org/11510.html)  or in the "results" section for each one of the examples.  If you comment here, be sure to sign your comment (either by writing your name or by writing three tildes, eg <nowiki>~~~</nowiki>, so the wiki will sign your name for you).
+
+  1. jQuery
+
+Each one of these pages has a functionality which can be tested. For visual users using the page's default style, the core functionality is in the middle of the page. Screen reader users, be aware that the functionality to test is under a H4-level header labeled "Functional demo".
+
+You should also try the alternate tests. These are in the right-hand column under a H4-level headernamed "Examples". For example, the Accordion test has examples labeled "Default functionality," "Fill space," "No auto height," "Collapse content," "Open on mouseover," "Customize icons," and "Sortable."
+
+    1. Accordion
+
+The accordion test has four expandable and collapsible sections filled with blocks of text (in this case,  test blocks of Latin prose).
+
+[Accordion](http://jqueryui.com/demos/accordion/)
+
+      1. Results
+
+    1. Auto complete
+
+The auto complete test provides a text box which should offer suggestions as you type. There's a limited set of words available in this test, but "Java", "JavaScript",, and "ColdFusion" all appear to be available.
+
+[Auto complete](http://jqueryui.com/demos/autocomplete/)
+
+      1. Results
+
+    1. Button
+
+These are just the buttons provided in this widget set. Do they work for you? Can you select them intuitively?
+
+[Button](http://jqueryui.com/demos/button/)
+
+      1. Results
+
+    1. Date picker
+
+This widget should allow you  to pick a date off a little graphical calendar when you focus in the input field.
+
+[Date Picker](http://jqueryui.com/demos/datepicker/)
+
+      1. Results
+
+    1. Dialog
+
+This test gives you what looks like a standard webpage (with some Latin text and a simple form),  but it also includes a dialog box entitled "Basic dialog". That dialog box should be closable, movable, resizable, and should include the readable text, "_This is the default dialog which is useful for displaying information. The dialog window can be moved, resized and closed with the 'x' icon._".
+
+[Dialog](http://jqueryui.com/demos/dialog/)
+
+      1. Results
+
+    1. Progress bar
+
+This test shows a purely-visual progress bar showing whether or not a process is complete. There are [variant versions of the progress bar available, one animated, the other resizable](http://jqueryui.com/demos/progressbar/).
+
+[Progress bar](http://jqueryui.com/demos/progressbar/)
+
+      1. Results
+
+    1. Slider
+
+This test provides a visual slider which can be moved with the mouse or the arrow keys.
+
+[Slider](http://jqueryui.com/demos/slider/)
+
+      1. Results
+
+    1. Tabs
+
+This test provides three boxes of Latin prose divided on pages by tabs.
+
+[Tabs](http://jqueryui.com/demos/tabs/)
+
+      1. Results
+
+    1. Draggable
+
+You should be able to drag the test around this page.
+
+[Draggable](http://jqueryui.com/demos/draggable/)
+
+      1. Results
+
+    1. Droppable
+
+You should be able to drop one of these objects on to the other.
+
+[Droppable](http://jqueryui.com/demos/droppable)
+
+      1. Results
+
+    1. Resizable
+
+You should be able to re-size this object.
+
+[Resizable](http://jqueryui.com/demos/resizable)
+
+      1. Results
+
+    1. Selectable
+
+You should be able to draw a box with your cursor to select multiple items, or select them with the arrow keys. You should be able to select nonadjacent items in this list by using your control key.
+
+[Selectable](http://jqueryui.com/demos/selectable)
+
+      1. Results
+
+    1. Sortable
+
+You should be able to sort this list by dragging.
+
+<http://jqueryui.com/demos/sortable>
+
+      1. Results
+
+    1. Position
+
+You should be able to reposition elements within this demonstration.
+
+<http://jqueryui.com/demos/position>
+
+      1. Results
+
+  1. Dojo and Dijit
+
+Dijit is the widget library that goes along with Dojo. Each of these pages describes what it is supposed to do and then has some examples under a section labeled "Examples" (which is a H2-level header). It looks like these examples are accessible under images labeled "View example", but I admit I'm not exactly sure that these examples will be even reachable by everyone's adaptive technology! More specifically, Mouseless Browsing doesn't seem to be able to see them; they seem to be generated by Dijit themselves and not by standard HTML tags. Please report in the original dw_accessibility post if you can't access them, and we will ask *[ktiedt](http://ktiedt.dreamwidth.org/)* for advice.
+
+On the one hand, I found these tests less intuitive to use than the ones on the jQuery page, so it might take some doing to figure them out. On the other hand, each page explains what its accessibility functionality is intended to be.
+
+    1. Calendar
+
+These tests provide a variety of calendar functions.
+
+[Calendar](http://www.dojotoolkit.org/reference-guide/dijit/Calendar.html#dijit-calendar)
+
+      1. Results
+
+    1. Color picker
+
+This provides a palette and a color picker which are supposed to be usable for screen reader and keyboard users as well as everybody else.
+
+[Color picker](http://www.dojotoolkit.org/reference-guide/dijit/ColorPalette.html#dijit-colorpalette)
+
+      1. Results
+
+    1. Declaration
+
+Actually I can't get this one to work so I'm not sure what it is supposed to do. :-( Report if you can get it to do anything!
+
+[Declaration](http://www.dojotoolkit.org/reference-guide/dijit/Declaration.html#dijit-declaration)
+
+      1. Results
+
+    1. Dialog
+
+These examples should give a button which, when pressed, pop up dialog boxes.
+
+[Dialog](http://www.dojotoolkit.org/reference-guide/dijit/Dialog.html#dijit-dialog)
+
+      1. Results
+
+    1. Editor
+
+This widget should provide a rich text editor. Really take this one for a spin, because accessible rich text editors are one of the holy grails of the web.
+
+[Editor](http://www.dojotoolkit.org/reference-guide/dijit/Editor.html#dijit-editor)
+
+      1. Results
+
+    1. In-line edit box
+
+These examples should provide a series of boxes containing text . You should be able to edit that text and have the changes appear on the page.
+
+[In-line edit box](http://www.dojotoolkit.org/reference-guide/dijit/InlineEditBox.html#dijit-inlineeditbox)
+
+      1. Results
+
+    1. Menu
+
+This example should provide some text that, when you right-click on it, pops up a screen reader-compatible menu. This menu should also be accessible according to the [listed keyboard commands](http://www.dojotoolkit.org/reference-guide/dijit/Menu.html#id5).
+
+[Menu](http://www.dojotoolkit.org/reference-guide/dijit/Menu.html#dijit-menu)
+
+      1. Results
+
+    1. Menubar
+
+This example should produce a window with drop-down menus.
+
+[Menubar](http://www.dojotoolkit.org/reference-guide/dijit/.html#dijit-menubar)
+
+      1. Results
+
+    1. Progress bar
+
+This pops up a window and a button. When you push the button, the progress bar should run. It's worth reading the [accessibility information](http://www.dojotoolkit.org/reference-guide/dijit/ProgressBar.html#accessibility) for this one, because it gives some hints about how it should interact with screen readers.
+
+[Progress bar](http://www.dojotoolkit.org/reference-guide/dijit/ProgressBar.html#dijit-progressbar)
+
+      1. Results
+
+    1. Title pane
+
+This should produce a window with a collapsible title pane over some content.
+
+[Title pane](http://www.dojotoolkit.org/reference-guide/dijit/TitlePane.html#dijit-titlepane)
+
+      1. Results
+
+    1. Toolbar
+
+This example should produce a toolbar with some buttons in it. I'm pretty sure the buttons don't do anything, but you should be able to learn what's in them and select them.
+
+[Toolbar](http://www.dojotoolkit.org/reference-guide/dijit/Toolbar.html#dijit-toolbar)
+
+      1. Results
+
+    1. Tool tip
+
+These examples are very different, so run both of the available examples. They should both produce windows that are designed to give tool tips are mouse overs. You should also be able to get the tool tips by keyboard commands, and they should announce to screen readers.
+
+[Tool tip](http://www.dojotoolkit.org/reference-guide/dijit/Tooltip.html#dijit-tooltip)
+
+      1. Results
+
+    1. Tool tip dialog
+
+These examples provide menus that, when you expand them, allow you to save information into a form.
+
+[Tool tip dialog](http://www.dojotoolkit.org/reference-guide/dijit/TooltipDialog.html#dijit-tooltipdialog)
+
+      1. Results
+
+    1. Tree
+
+I admit, I can't get this set to work. If you can, tell us what it does.
+
+[Tree](http://www.dojotoolkit.org/reference-guide/dijit/Tree.html#dijit-tree)
+
+      1. Results
+
+    1. Currency text box
+
+This text box should complain if you don't put in a value containing both dollars and cents. It should explain what the error is, and then should reformat any correct input into dollars and cents.
+
+[Currency text box](http://www.dojotoolkit.org/reference-guide/dijit/form/CurrencyTextBox.html#dijit-form-currencytextbox)
+
+      1. Results
+
+    1. Date text box
+
+This text box should allow you either to type in the date manually or select one from a calendar which drops down when you enter the text field.
+
+[Date text box](http://www.dojotoolkit.org/reference-guide/dijit/form/DateTextBox.html#dijit-form-datetextbox)
+
+      1. Results
+
+    1. Number spinner
+
+This text input field should complain if you enter any value that is not a digit, and it should tell you what the error is. You should also be able to use the mouse or the arrow keys to increase or decrease the number.
+
+[Number spinner](http://www.dojotoolkit.org/reference-guide/dijit/form/NumberSpinner.html#dijit-form-numberspinner)
+
+      1. Results
+
+    1. Text boxes
+
+This set of examples are a series of text boxes, which should all allow input with specific constraints, usually detailed on the individual example pages.
+
+[Number text box](http://www.dojotoolkit.org/reference-guide/dijit/form/NumberTextBox.html#dijit-form-numbertextbox)
+[Simple text area](http://www.dojotoolkit.org/reference-guide/dijit/form/SimpleTextarea.html#dijit-form-simpletextarea)
+[Expanding/contracting text area](http://www.dojotoolkit.org/reference-guide/dijit/form/Textarea.html#dijit-form-textarea)
+[Plain text box](http://www.dojotoolkit.org/reference-guide/dijit/form/TextBox.html#dijit-form-textbox)
+[Time text box: type or choose a time](http://www.dojotoolkit.org/reference-guide/dijit/form/TimeTextBox.html#dijit-form-timetextbox)
+[Validation text box](http://www.dojotoolkit.org/reference-guide/dijit/form/ValidationTextbox.html#dijit-form-validationtextbox)
+
+      1. Results
+
+    1. Auto complete combo box
+
+A “auto complete”, which allows the user to type any value and just gives suggested completions
+
+[Auto complete combo box](http://www.dojotoolkit.org/reference-guide/dijit/form/ComboBox.html#dijit-form-combobox)
+
+      1. Results
+
+    1. Multi select
+
+Allows the selection of multiple items
+
+[Multi select](http://www.dojotoolkit.org/reference-guide/dijit/form/MultiSelect.html#dijit-form-multiselect)
+
+      1. Results
+
+    1. Filter select
+
+Similar to a select but with type-ahead filtering of the drop down list
+
+[Filter select](http://www.dojotoolkit.org/reference-guide/dijit/form/FilteringSelect.html#dijit-form-filteringselect)
+
+      1. Results
+
+    1. Button
+
+A representation of a normal button.
+
+[Button](http://www.dojotoolkit.org/reference-guide/dijit/form/Button.html#dijit-form-button)
+
+      1. Results
+
+    1. Combo button
+
+A button with an arrow to show a drop down (often a menu)
+
+[Combo button](http://www.dojotoolkit.org/reference-guide/dijit/form/ComboButton.html#dijit-form-combobutton)
+
+      1. Results
+
+    1. Drop-down button
+
+A button which displays a menu or some other popup when you press it
+
+[Drop-down button](http://www.dojotoolkit.org/reference-guide/dijit/form/DropDownButton.html#dijit-form-dropdownbutton)
+
+      1. Results
+
+    1. Toggle button
+
+A cross between a Button and a Checkbox widget
+
+[Toggle button](http://www.dojotoolkit.org/reference-guide/dijit/form/ToggleButton.html#dijit-form-togglebutton)
+
+      1. Results
+
+    1. Form checkbox
+
+Nearly the same as an HTML checkbox, but with fancy styling
+
+[Form checkbox](http://www.dojotoolkit.org/reference-guide/dijit/form/CheckBox.html#dijit-form-checkbox)
+
+      1. Results
+
+    1. Radio button
+
+To select one choice from a list
+
+[Radio button](http://www.dojotoolkit.org/reference-guide/dijit/form/RadioButton.html#dijit-form-radiobutton)
+
+      1. Results
+
+    1. Form slider
+
+A scale with a handle you can drag up/down or left/right to select a value
+
+[Form slider](http://www.dojotoolkit.org/reference-guide/dijit/form/Slider.html#dijit-form-slider)
+
+      1. Results

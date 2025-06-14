@@ -1,0 +1,1 @@
+Hey I dunno if anybody ever reads the discussion pages here, but wherever possible can you refer to specific bugs/journal logs/qdb entries/etc in the entries here? Extra bonus credit for links. It's somehow more *real* to put "I screwed up on ___" than "Hey, I screw up heaps!"

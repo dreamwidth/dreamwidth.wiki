@@ -1,0 +1,1 @@
+Basic dreamwidth icon, by <ljuser>lauralaitaine</ljuser>

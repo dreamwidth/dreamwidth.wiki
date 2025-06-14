@@ -1,0 +1,1 @@
+These graphics are structural guides to different styles.  See [this post](http://dw-styles.dreamwidth.org/13988.html) in <dwcomm>dw_styles</dwcomm> by <dwuser>chagrined</dwuser> for the original source.

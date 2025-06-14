@@ -1,0 +1,3 @@
+The admin console is found at [/admin/console/](http://www.dreamwidth.org/admin/console/). [There is a reference to its commands.](http://www.dreamwidth.org/admin/console/reference) [Fu has put together some useful greasemonkey scripts](http://afunamatata.com/greasemonkey/), some of which are relevant to console use, especially on the support boards.
+
+Site administrators and others who have been granted [privs](privs) can use the admin console. Regular users can also use the admin console to perform some tasks as an alternative to a GUI method, or if no GUI method exists. (One of the development tasks: make sure there are GUI methods for all admin console tasks.)

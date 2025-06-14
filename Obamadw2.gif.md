@@ -1,0 +1,1 @@
+Obamafied Not Livejournal, by <ljuser>tzikeh</ljuser>

@@ -1,0 +1,1 @@
+[Ljbackup.pl](Ljbackup.pl) is the [backup tool](Compatible clients) created by Livejournal. It uses the [clustermove_inprogress table](Database_Table:_clustermove_inprogress).
