@@ -1,9 +1,0 @@
-{{Database Table|name=tor_proxy_exits|table type=global|need desc=1|repo=dw-free}}
-= Definition =
-<source lang="sql">
-CREATE TABLE tor_proxy_exits (
-    addr VARCHAR(15) NOT NULL,
-    PRIMARY KEY (addr)
-)
-</source>
-{{Database Table Footer}}

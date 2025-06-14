@@ -1,8 +1,0 @@
-{{Database Table|name=recentactions|table type=clustered|need desc=1|repo=dw-free}}
-= Definition =
-<source lang="sql">
-CREATE TABLE recentactions (
-    what CHAR(2) NOT NULL
-) ENGINE=MYISAM
-</source>
-{{Database Table Footer}}

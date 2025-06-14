@@ -1,1 +1,0 @@
-This screen shows the results screen that users would see when they clicked on the "Support" link.

@@ -1,4 +1,0 @@
-{{Database Relationship/Concept
-|From table=active_user_summary
-|From field=clusterid
-|To page=Cluster}}

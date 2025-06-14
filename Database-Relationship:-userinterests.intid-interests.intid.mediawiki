@@ -1,6 +1,0 @@
-{{Database Relationship
-|From table=userinterests
-|To table=interests
-|From field=intid
-|To field=intid
-|Type=Foreign key}}

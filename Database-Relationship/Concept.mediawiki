@@ -1,5 +1,0 @@
-<includeonly>{{DISPLAYTITLE:Database Relationship: {{{From table}}}.{{{From field}}} {{{To page}}}}}{{#set:From table={{{From table}}}|from field={{{From field}}}|relationship type=Concept|Kind=Database Relationship|From page=Database Table: {{{From table}}}|To page={{{To page}}}}}
-Relationship from {{DBField|{{{From table}}}|{{{From field}}}}} to [[{{{To page}}}]] ( Concept )[[Category:Database Relationships]]
-</includeonly><noinclude>
-If this is a relationship to another table, use [[Template:Database_Relationship]]
-</noinclude>

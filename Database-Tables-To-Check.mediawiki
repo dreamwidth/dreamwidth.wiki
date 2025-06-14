@@ -1,1 +1,0 @@
-These database tables need to be manually checked, they might be missing, or flagged as dropped in update-db-general.pl
