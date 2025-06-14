@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=userproplite2
+|To table=user
+|From field=userid
+|To field=userid
+|Type=Foreign key}}

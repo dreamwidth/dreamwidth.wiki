@@ -1,0 +1,19 @@
+These are installation topics that could possibly use some instructions for; some might already have good instructions existing, but not on the wiki or readily apparent.
+
+* [[Worker setup]] -- Set up workers.  Base instructions are [http://www.livejournal.com/doc/server/lj.install.workers_setup.html here], but they should be double checked and vetted and worked into our documentation.
+* [[Subdomain setup]]
+* [[SSL setup]]
+* [[Set the default journal style for an account type]]
+* [[Add a community to the list of creation friends]]
+* [[Removing and adding journal styles to the system]] -- How to remove/add styles to the system
+* [[Jabber setup]] -- How to set up the Jabber system
+* [[User email address setup]]
+* [[Post by email setup]]
+* [[Allowing users to use their own domains]]
+* [[Perlbal setup]]
+* [[Shop setup]]
+* [[Getting the import system to work]]
+
+
+[[Category: Dreamwidth Installation]]
+[[Category: Brainstorming]]

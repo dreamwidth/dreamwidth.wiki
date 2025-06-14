@@ -1,0 +1,6 @@
+<dwuser>karzilla</dwuser> (<dwuser>kareila</dwuser>) is DevCom, the staff liaison whose tasks include mentoring, coaching, and generally being available as a resource to developers. She has served as DevCom since [[Dreamwidth_Timeline#July_2015|July 2015]]. 
+
+Signup for appointments is in the latest [http://karzilla.dreamwidth.org/tag/devchat devchat post].
+
+
+[[Category:Development]][[Category: Getting Started]]

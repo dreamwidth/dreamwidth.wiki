@@ -1,0 +1,17 @@
+= 3 Column =
+
+== Pros ==
+Icon on left 
+
+Easy access to link/memories/comments/reply/etc
+
+Reasonable textbox size 
+
+Background image
+
+== Cons ==
+
+[[Category: Styles Pros and Cons|3 Column]]
+Awkward placement of mood icon
+
+Less than obvious lock icon

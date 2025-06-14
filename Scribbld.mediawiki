@@ -1,0 +1,12 @@
+[http://www.scribbld.net/ Scribbld] is a LiveJournal based clone!
+== Features ==
+
+* Information last updated: [[site information updated::October, 29 2009]]
+{{Site LJ-based data limits}}
+* Uses the [[site codebase::LiveJournal]] codebase.
+* {{site icons offered|default=50|default text=for free accounts|paid=225|max=1,500|max text=for Permanent Accounts|pre extra=10 for new accounts.}}
+* Free account creation is [[site free account creation::open]].
+* Yearly paid account costs [[site paid account low::$20.00]] {{#set:site paid account high=$50.00}}
+
+[[Category:LJ-based Services]]
+[[Category:Obsolete]]

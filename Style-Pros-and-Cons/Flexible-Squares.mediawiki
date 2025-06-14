@@ -1,0 +1,13 @@
+= Flexible Squares =
+
+== Pros ==
+
+* Well-integrated color picker for background colors
+* GUI background image selector
+* Well classed for CSS styling
+
+== Cons ==
+
+* Basic layout not entirely fluid; sidebar, especially, overflows at larger font settings
+
+[[Category: Styles Pros and Cons|Flexible Squares]]

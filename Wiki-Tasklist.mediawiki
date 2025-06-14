@@ -1,0 +1,26 @@
+Should the General Tasks list be organized by priority? --[[User:Echan|Echan]] 18:13, 10 April 2009 (UTC)
+
+:Sure!  Although I haven't thought about what those priorities might be.  Also, I think one of the generals is duplicated in the assigneds.  --[[User:Foxfirefey|Foxfirefey]] 19:54, 10 April 2009 (UTC)
+
+::OK!  I'll work on it now.  I'll figure out the priorities as they seem to me;  feel free to reorder them if you see a problem. --[[User:Echan|Echan]] 20:19, 10 April 2009 (UTC)
+
+::Done now.  Ended up doing it partially by priority, and partially from easy to hard.  I also reworded almost everything.  I wanted to make very action-y, but also inviting and simple to jump right it. --[[User:Echan|Echan]] 21:32, 10 April 2009 (UTC)
+
+:::Looks good!  Thank you!  --[[User:Foxfirefey|Foxfirefey]] 09:18, 11 April 2009 (UTC)
+
+== For owners ==
+
+http://wiki.dwscoalition.org/notes/Change_config-local.pl_to_fix_DBINFO needs to be renamed to http://wiki.dwscoalition.org/notes/Change_config-private.pl_to_fix_DBINFO
+
+DBINFO is not in config-local.
+
+-- ninetydegrees
+
+:Done. [[User:Ninetydegrees|Ninetydegrees]] 12:43, 29 October 2009 (UTC)
+
+== Removed Assigned Section ==
+
+These general tasks have specific people assigned to them:
+* update [http://wiki.dwscoalition.org/notes/Known_Issues Known Issues] from bugzilla (at least weekly, better daily). --[[User:Piranha|Piranha]] 23:29, 7 April 2009 (UTC)
+* update [http://wiki.dwscoalition.org/notes/Dreamwidth_changes_from_LJ DW changes from LJ] from bugzilla. --okwari
+*update [http://wiki.dwscoalition.org/notes/Community_List Community List] (including sub pages) from the promo communities. --[[User:Jamie|Jamie]] updated thru 2100PST, May 2 2009

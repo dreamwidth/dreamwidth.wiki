@@ -1,0 +1,8 @@
+== {{{2}}} ==
+{{#ask: {{{userparam}}}[[Type::{{{2}}}]]
+ | ?Name
+ | ?Description
+ | link=none
+ | format=template
+ | template=SemanticDLList
+}}

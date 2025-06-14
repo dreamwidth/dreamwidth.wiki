@@ -1,0 +1,16 @@
+{{Database Table|name=pollproplist2|table type=global|repo=dw-free}}
+[[Description::This table stores metadata of poll properties used.]]
+
+You can see the props that get populated into this table at [[Proplists/pollprop]].
+= Definition =
+<source lang="sql">
+CREATE TABLE pollproplist2 (
+    propid SMALLINT UNSIGNED NOT NULL PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(255) DEFAULT NULL,
+    des VARCHAR(255) DEFAULT NULL,
+    scope ENUM('general', 'local') DEFAULT 'general' NOT NULL,
+
+    UNIQUE KEY (name)
+)
+</source>
+{{Database Table Footer}}

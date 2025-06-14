@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=clientusage
+|To table=clients
+|From field=clientid
+|To field=clientid
+|Type=Foreign key}}

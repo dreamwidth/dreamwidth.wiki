@@ -1,0 +1,13 @@
+{{Database Table|name=logtagsrecent|table type=clustered|repo=dw-free}}
+[[Description::This table stores data for mapping tags.]] It's like [[Database Table: logtags|logtags]], except it's only for the most recent 100 tags-to-entry.
+= Definition =
+<source lang="sql">
+CREATE TABLE logtagsrecent (
+    journalid INT UNSIGNED NOT NULL,
+    jitemid   MEDIUMINT UNSIGNED NOT NULL,
+    kwid      INT UNSIGNED NOT NULL,
+
+    PRIMARY KEY (journalid, kwid, jitemid)
+)
+</source>
+{{Database Table Footer}}

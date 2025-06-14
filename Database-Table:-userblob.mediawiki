@@ -1,0 +1,15 @@
+{{Database Table|name=userblob|table type=clustered|repo=dw-free}}
+[[description::Ancient system for storing userpics.  Used if MogileFS or BlobCache is not being run.]]
+= Definition =
+<source lang="sql">
+CREATE TABLE userblob (
+    journalid   INT       UNSIGNED NOT NULL,
+    domain      TINYINT   UNSIGNED NOT NULL,
+    blobid      MEDIUMINT UNSIGNED NOT NULL,
+    length      MEDIUMINT UNSIGNED,
+
+    PRIMARY KEY (journalid, domain, blobid),
+    KEY (domain)
+)
+</source>
+{{Database Table Footer}}

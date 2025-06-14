@@ -1,0 +1,13 @@
+{{Database Table|name=logprop2|table type=clustered|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE logprop2 (
+    journalid  INT UNSIGNED NOT NULL,
+    jitemid MEDIUMINT UNSIGNED NOT NULL,
+    propid TINYINT unsigned NOT NULL,
+    value VARCHAR(255) default NULL,
+
+    PRIMARY KEY (journalid,jitemid,propid)
+)
+</source>
+{{Database Table Footer}}

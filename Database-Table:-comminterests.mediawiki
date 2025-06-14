@@ -1,0 +1,13 @@
+{{Database Table|name=comminterests|table type=global|repo=dw-free}}
+[[Description::This table links community-type users to interests.]]
+= Definition =
+<source lang="sql">
+CREATE TABLE comminterests (
+    userid int(10) unsigned NOT NULL default '0',
+    intid int(10) unsigned NOT NULL default '0',
+
+    PRIMARY KEY  (userid,intid),
+    KEY (intid)
+)
+</source>
+{{Database Table Footer}}

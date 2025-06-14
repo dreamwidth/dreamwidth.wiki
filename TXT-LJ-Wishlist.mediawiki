@@ -1,0 +1,8 @@
+(NB: TxtLJ is a). ljcom code (not available to DW), b). a very expensive service to offer, c). a pain in the ass to set up. We likely won't offer it for a while, if at all. This isn't to say we shouldn't record suggestions about it in case we decide to in future, but just so everyone knows it isn't going to be soon. --[[User:Rahaeli|Rahaeli]] 09:24, 14 January 2009 (UTC))
+
+* http://community.livejournal.com/suggestions/850725.html - TXT-LJ could place messages received within a few seconds of each other in the same post, to reverse splitting of messages by mobile service providers. No in-depth discussion, but concerns that (a) these messages sometimes appear out of order, and (b) the 160-char limit is a function of SMS, not LJ.
+
+* http://dw-coolhunters.dreamwidth.org/473.html?thread=4057 - It's hardly documented at LJ, but you can text "Lazy {word(s) you are wanting to research}" to the TXTLJ number and it will automatically post a wiki on the desired subject to a private post in your journal.
+
+
+[[Category: Wishlists]]

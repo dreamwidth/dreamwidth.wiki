@@ -1,0 +1,9 @@
+<includeonly><div class="warnbox"><b>Needs Update</b>: {{{text|This page has been found in need of an update.  Information may be wrong or outdated!}}}</div>
+[[Category:Articles Needing Updates]]</includeonly><noinclude>This template is used to mark articles that could really use an update, as opposed to just being expanded.  (See [[Template:Expand]].)  Specific notes can be added to the box through use of the "text" parameter.  Example use:
+
+ <nowiki>{{Update}}
+{{Update|text=Specific notes about update.}}</nowiki>
+
+{{Update|text=We no longer use this library.}}
+
+[[Category: Templates]]</noinclude>

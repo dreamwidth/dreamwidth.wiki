@@ -1,0 +1,16 @@
+{{Database Table|name=dw_pp_details|table type=global|repo=dw-free|removed=1|removed in=446f75a17f85}}
+[[description::Designed for DW Payment system but never used.]]
+= Definition =
+<source lang="sql">
+CREATE TABLE dw_pp_details (
+    paymentid int unsigned NOT NULL,
+
+    email varchar(255),
+    firstname varchar(255),
+    lastname varchar(255),
+    payerid varchar(255),
+
+    PRIMARY KEY (paymentid)
+)
+</source>
+{{Database Table Footer|removed=1}}

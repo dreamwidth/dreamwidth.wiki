@@ -1,0 +1,8 @@
+[[Category:Administration]]
+Lists of properties ( props ) for storing various extra information for certain items.
+
+* [[Proplists/userprop|User props]]
+* [[Proplists/logprop|Log props]] ( e.g. Entry props )
+* [[Proplists/talkprop|Talk props]] ( e.g. Comment props )
+* [[Proplists/pollprop|Poll props]]
+* [[Proplists/usermsgprop|User Message props]]

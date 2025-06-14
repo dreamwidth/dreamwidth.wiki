@@ -1,0 +1,4 @@
+{{Database Relationship/Concept
+|From table=actionhistory
+|From field=clusterid
+|To page=Cluster}}

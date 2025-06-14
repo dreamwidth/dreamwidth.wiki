@@ -1,0 +1,57 @@
+The two classes involved with dates are [http://www.dreamwidth.org/customize/advanced/layerbrowse?id=core2#class.Date Date], which represents a date, and [http://www.dreamwidth.org/customize/advanced/layerbrowse?id=core2#class.DateTime DateTime], which represents both a date and time.
+
+== Getting the current date or time ==
+
+The function you use for this is [http://www.dreamwidth.org/customize/advanced/layerbrowse?id=core2#func.journal_current_datetime%28%29 journal_current_datetime()], which returns the current DateTime in the timezone of the journal being viewed.
+
+<syntaxhighlight lang="s2">
+# Get both the date and the time
+var DateTime current_datetime = journal_current_datetime();
+# Because DateTime is a child class of Date, you can also get
+# just the date by casting 
+var Date current_date = journal_current_datetime() as Date;
+</syntaxhighlight>
+
+Alternatively, use the <tt>local_time</tt> or <tt>time</tt> variables inside of the current <tt>Page</tt>:
+
+<syntaxhighlight lang="s2">
+# Get the current page
+Page p = get_page();
+# Get the time according to the journal's timezone
+var DateTime local_datetime = p->local_time();
+# Get the GMT time
+var DateTime gmt_datetime = p->time():
+</syntaxhighlight>
+
+== Printing out the current date or time ==
+
+== Getting the day of the week ==
+
+The Date and DateTime classes both have a function called [http://www.dreamwidth.org/customize/advanced/layerbrowse?id=core2#meth.Date::day_of_week%28%29 day_of_week].  It returns an integer between 1 and 7, where Sunday starts at 1 and Saturday ends at 7.  You can then get the name of the day from one of several properties:
+
+* <tt>lang_dayname_long</tt> -- Array containing the long name of the day: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday
+* <tt>lang_dayname_short</tt> -- Array containing day abbreviations: Sun, Mon, Tue, Wed, Thu, Fri, Sat
+* <tt>lang_dayname_shorter</tt> -- Array containing day letters: S, M, T, W, T, F, S
+
+<syntaxhighlight lang="s2">
+# We'll use the current time as our DateTime class
+var DateTime current_datetime = journal_current_datetime();
+# Get our day of the week number
+var int weekday = $current_datetime->day_of_week();
+# Get all of the possible week day labels, using our day of the week number
+var string full_dayname = $*lang_dayname_long[$weekday];
+var string short_dayname = $*lang_dayname_short[$weekday];
+var string letter_dayname = $*lang_dayname_shorter[$weekday];
+# Example printing
+print "Possible weekday labels: $full_dayname $short_dayname $letter_dayname";
+</syntaxhighlight>
+
+If it was a Thursday, the above would print out:
+
+ Possible weekday labels: Thursday Thu T
+
+== Linking to a journal's archive pages for a given day ==
+
+== Comparing two dates to see which is more recent ==
+
+[[Category: S2 Cookbook]]

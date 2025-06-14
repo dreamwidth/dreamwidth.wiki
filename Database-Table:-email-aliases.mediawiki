@@ -1,0 +1,11 @@
+{{Database Table|name=email_aliases|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE email_aliases (
+    alias VARCHAR(255) NOT NULL,
+    rcpt VARCHAR(255) NOT NULL,
+
+    PRIMARY KEY (alias)
+)
+</source>
+{{Database Table Footer}}

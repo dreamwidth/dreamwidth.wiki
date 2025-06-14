@@ -1,0 +1,11 @@
+<div class="warnbox"><b>Cleanup</b>: {{{text|This page needs clean up.}}} Please refer to the [[Wiki Style Guide]] and [[Manual of Style]] pages.<includeonly>[[Category:Articles Needing Cleanup]]</includeonly></div><noinclude>
+This template is on articles that need cleanup.  (See [[Template:Update]] and [[Template:Expand]] for other instructions.)  Specific notes can be added to the box through use of the "text" parameter. Usage:
+
+ <nowiki>{{Cleanup}}
+{{Cleanup|text=You can add a specific note, too.}}</nowiki>
+
+Example:
+
+{{Cleanup|text=Please break this page up into sections!}}
+
+[[Category: Templates]]</noinclude>

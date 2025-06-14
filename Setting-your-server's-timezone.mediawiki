@@ -1,0 +1,5 @@
+In Ubuntu, as <code>root</code> or using <code>sudo</code>:
+
+ dpkg-reconfigure tzdata
+
+[[Category: Administration]]

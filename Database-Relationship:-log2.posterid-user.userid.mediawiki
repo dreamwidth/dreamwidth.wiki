@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=log2
+|To table=user
+|From field=posterid
+|To field=userid
+|Type=Foreign key}}

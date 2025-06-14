@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=user
+|To table=moodthemes
+|From field=moodthemeid
+|To field=moodthemeid
+|Type=Foreign key}}

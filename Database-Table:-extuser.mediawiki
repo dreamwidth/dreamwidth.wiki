@@ -1,0 +1,14 @@
+{{Database Table|name=extuser|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE extuser (
+    userid  INT UNSIGNED NOT NULL PRIMARY KEY,
+    siteid  INT UNSIGNED NOT NULL,
+    extuser    VARCHAR(50),
+    extuserid  INT UNSIGNED,
+
+    UNIQUE KEY `extuser` (siteid, extuser),
+    UNIQUE KEY `extuserid` (siteid, extuserid)
+)
+</source>
+{{Database Table Footer}}

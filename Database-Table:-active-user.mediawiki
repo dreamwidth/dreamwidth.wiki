@@ -1,0 +1,13 @@
+{{Database Table|name=active_user|table type=clustered|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE active_user (
+    userid INT UNSIGNED NOT NULL,
+    type   CHAR(1) NOT NULL,
+    time   INT UNSIGNED NOT NULL,
+
+    KEY (userid),
+    KEY (time)
+)
+</source>
+{{Database Table Footer}}

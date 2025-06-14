@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=acctcode_promo
+|To table=user
+|From field=suggest_journalid
+|To field=userid
+|Type=Foreign key}}

@@ -1,0 +1,24 @@
+{{Database Table|name=dw_payments|table type=global|repo=dw-free|removed=1|removed in=446f75a17f85}}
+[[description::Designed for DW Payment system but never used.]]
+= Definition =
+<source lang="sql">
+CREATE TABLE dw_payments (
+    paymentid int unsigned NOT NULL auto_increment,
+    paydate int unsigned NOT NULL,
+    pp_token varchar(20) NOT NULL,
+    from_userid int unsigned,
+    target_userid int unsigned,
+    target_username varchar(15),
+    typeid smallint unsigned NOT NULL,
+    duration smallint unsigned NOT NULL,
+    amount smallint unsigned NOT NULL,
+    status varchar(20) NOT NULL,
+
+    PRIMARY KEY (paymentid),
+    INDEX (paydate, pp_token),
+    INDEX (from_userid),
+    INDEX (target_userid),
+    INDEX (status)
+)
+</source>
+{{Database Table Footer|removed=1}}

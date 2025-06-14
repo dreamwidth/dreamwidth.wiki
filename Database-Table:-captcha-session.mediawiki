@@ -1,0 +1,14 @@
+{{Database Table|name=captcha_session|table type=clustered|repo=dw-free|removed=1|removed in=2abdaecdcfe8}}
+= Definition =
+<source lang="sql">
+CREATE TABLE captcha_session (
+    sess char(20) NOT NULL default '',
+    sesstime int(10) unsigned NOT NULL default '0',
+    lastcapid int(11) default NULL,
+    trynum smallint(6) default '0',
+
+    PRIMARY KEY  (`sess`),
+    KEY sesstime (`sesstime`)
+)
+</source>
+{{Database Table Footer|removed=1}}

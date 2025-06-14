@@ -1,0 +1,3 @@
+These pages are used to test different wiki features.
+
+[[Category: Wiki Management]]

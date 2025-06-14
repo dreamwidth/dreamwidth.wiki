@@ -1,0 +1,4 @@
+Unfortunately, Dreamwidth will not be participating in Google Summer of Code for 2011.  Apologies!  New devs are still always welcome, however--just swing by and say hi in [[IRC]] or in <dwcomm>dw_dev</dwcomm> or <dwcomm>dw_dev_training</dwcomm> (you can contact foxfirefey@gmail.com for an invite code for a Dreamwidth account if you do not have one).
+
+[[Category: Summer of Code]]
+[[Category: Obsolete]]

@@ -1,0 +1,13 @@
+{{Database Table|name=vgift_tags|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE vgift_tags (
+    tagid      INT UNSIGNED NOT NULL,
+    vgiftid    INT UNSIGNED NOT NULL,
+
+    PRIMARY KEY (tagid, vgiftid),
+    INDEX (vgiftid),
+    INDEX (tagid)
+)
+</source>
+{{Database Table Footer}}

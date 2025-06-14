@@ -1,0 +1,9 @@
+{{Database Table|name=jabcluster|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE jabcluster (
+    clusterid  INT UNSIGNED PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    address    VARCHAR(255) NOT NULL
+)
+</source>
+{{Database Table Footer}}

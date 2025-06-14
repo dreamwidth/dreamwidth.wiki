@@ -1,0 +1,1 @@
+Hey, [[Database Relationships]] is really just a page to make sure all the relationships aren't flagged as orphans, the individual table pages are a better way to view the relationships. [[User:Exor674|Exor674]] 08:31, 5 February 2010 (UTC)

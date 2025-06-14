@@ -1,0 +1,14 @@
+{{Database Table|name=userproplite|table type=global|repo=dw-free}}
+[[description::Associates users to properties at the global level.]] See also [[Database Table: userproplite2|userproplite2]]
+= Definition =
+<source lang="sql">
+CREATE TABLE userproplite (
+    userid int(10) unsigned NOT NULL default '0',
+    upropid smallint(5) unsigned NOT NULL default '0',
+    value varchar(255) default NULL,
+
+    PRIMARY KEY  (userid,upropid),
+    KEY (upropid)
+)
+</source>
+{{Database Table Footer}}

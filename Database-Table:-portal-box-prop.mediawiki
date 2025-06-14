@@ -1,0 +1,12 @@
+{{Database Table|name=portal_box_prop|table type=global|repo=dw-free|removed=1|removed in=927e88ec3a0e}}
+= Definition =
+<source lang="sql">
+CREATE TABLE portal_box_prop (
+userid INT(10),
+pboxid SMALLINT,
+ppropid SMALLINT,
+propvalue VARCHAR(255) BINARY,
+PRIMARY KEY(userid, pboxid, ppropid)
+)
+</source>
+{{Database Table Footer|removed=1}}

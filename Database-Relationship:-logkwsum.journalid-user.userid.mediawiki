@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=logkwsum
+|To table=user
+|From field=journalid
+|To field=userid
+|Type=Foreign key}}

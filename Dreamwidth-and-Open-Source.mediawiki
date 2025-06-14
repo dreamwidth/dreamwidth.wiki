@@ -1,0 +1,7 @@
+{{Expand|text=This should have more stuff on it about what open source means, etc.}}
+
+Dreamwidth is open source software, which means that the source code is free and available for others to use, change, and redistribute.  It is distributed under two licenses: GPLv2 or later or the Artistic license.
+
+* [http://producingoss.com/ Producing  Open Source Software] -- How to Run a Successful Free Software Project
+
+[[Category: Index]]

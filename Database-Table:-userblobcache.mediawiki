@@ -1,0 +1,14 @@
+{{Database Table|name=userblobcache|table type=global|repo=dw-free|removed=1|removed in=1198e89d8511}}
+[[description::Ancient system for storing userpics.  Used if MogileFS or BlobStore is not being run]]
+= Definition =
+<source lang="sql">
+CREATE TABLE userblobcache (
+    userid     INT UNSIGNED NOT NULL,
+    bckey      VARCHAR(60) NOT NULL,
+    PRIMARY KEY (userid, bckey),
+    timeexpire  INT UNSIGNED NOT NULL,
+    INDEX (timeexpire),
+    value    MEDIUMBLOB
+)
+</source>
+{{Database Table Footer|removed=1}}

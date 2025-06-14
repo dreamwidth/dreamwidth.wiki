@@ -1,0 +1,13 @@
+{{Database Table|name=pollsubmission|table type=global|repo=dw-free|removed=1|removed in=a907ed584e44}}
+Deprecated in favor of [[Database Table: pollsubmission2|pollsubmission2]] (clustered).
+= Definition =
+<source lang="sql">
+CREATE TABLE pollsubmission (
+  pollid int(10) unsigned NOT NULL default '0',
+  userid int(10) unsigned NOT NULL default '0',
+  datesubmit datetime NOT NULL default '0000-00-00 00:00:00',
+  PRIMARY KEY  (pollid,userid),
+  KEY (userid)
+)
+</source>
+{{Database Table Footer|removed=1}

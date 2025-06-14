@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=community
+|To table=user
+|From field=ownerid
+|To field=userid
+|Type=Foreign key}}

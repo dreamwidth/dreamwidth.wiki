@@ -1,0 +1,13 @@
+= Bloggish =
+
+== Pros ==
+
+* Well classed for CSS purposes.
+* Good basic sidebar modules.
+
+== Cons ==
+
+* Low on features; layout layer is deliberately gelded.
+* Inflexible sidebar.
+
+[[Category: Styles Pros and Cons|Bloggish]]

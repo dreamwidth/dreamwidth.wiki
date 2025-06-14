@@ -1,0 +1,17 @@
+{{Database Table|name=support_answers|table type=global|repo=dw-free}}
+[[Description::This table stores stock answers for the Support system.]] Answers are viewable by those with the '''supporthelp''' [[Privileges|priv]], and are editable by people who have the ability to grant privileges in their category.
+= Definition =
+<source lang="sql">
+CREATE TABLE support_answers (
+    ansid INT UNSIGNED NOT NULL,
+    spcatid INT UNSIGNED NOT NULL,
+    lastmodtime INT UNSIGNED NOT NULL,
+    lastmoduserid INT UNSIGNED NOT NULL,
+    subject VARCHAR(255),
+    body TEXT,
+
+    PRIMARY KEY (ansid),
+    KEY         (spcatid)
+)
+</source>
+{{Database Table Footer}}

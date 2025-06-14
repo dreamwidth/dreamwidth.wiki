@@ -1,0 +1,12 @@
+{{Database Table|name=dbweights|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE dbweights (
+    dbid    TINYINT UNSIGNED NOT NULL,
+    role    VARCHAR(25) NOT NULL,
+    PRIMARY KEY (dbid, role),
+    norm    TINYINT UNSIGNED NOT NULL,
+    curr    TINYINT UNSIGNED NOT NULL
+)
+</source>
+{{Database Table Footer}}

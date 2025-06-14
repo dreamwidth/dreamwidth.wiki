@@ -1,0 +1,7 @@
+= Component =
+
+== Pros ==
+
+== Cons ==
+
+[[Category: Styles Pros and Cons|Component]]

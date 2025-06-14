@@ -1,0 +1,15 @@
+{{Database Table|name=ml_langdomains|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE ml_langdomains (
+    lnid   SMALLINT UNSIGNED NOT NULL,
+    dmid   TINYINT UNSIGNED NOT NULL,
+    PRIMARY KEY (lnid, dmid),
+    dmmaster ENUM('0','1') NOT NULL,
+    lastgetnew DATETIME,
+    lastpublish DATETIME,
+    countokay    SMALLINT UNSIGNED NOT NULL,
+    counttotal   SMALLINT UNSIGNED NOT NULL
+)
+</source>
+{{Database Table Footer}}

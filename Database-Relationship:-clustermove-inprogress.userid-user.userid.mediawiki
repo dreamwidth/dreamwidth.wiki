@@ -1,0 +1,6 @@
+{{Database Relationship
+|From table=clustermove_inprogress
+|To table=user
+|From field=userid
+|To field=userid
+|Type=Foreign key}}

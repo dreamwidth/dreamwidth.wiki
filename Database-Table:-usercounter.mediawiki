@@ -1,0 +1,12 @@
+{{Database Table|name=usercounter|table type=global|need desc=1|repo=dw-free}}
+See also [[Database Table: counter|counter]]
+= Definition =
+<source lang="sql">
+CREATE TABLE usercounter (
+    journalid  INT UNSIGNED NOT NULL,
+    area       CHAR(1) NOT NULL,
+    PRIMARY KEY (journalid, area),
+    max        INT UNSIGNED NOT NULL
+)
+</source>
+{{Database Table Footer}}

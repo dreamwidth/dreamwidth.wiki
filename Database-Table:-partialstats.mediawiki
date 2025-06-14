@@ -1,0 +1,12 @@
+{{Database Table|name=partialstats|table type=global|need desc=1|repo=dw-free}}
+= Definition =
+<source lang="sql">
+CREATE TABLE partialstats (
+    jobname  VARCHAR(50) NOT NULL,
+    clusterid MEDIUMINT NOT NULL DEFAULT 0,
+    calctime  INT(10) UNSIGNED,
+
+    PRIMARY KEY (jobname, clusterid)
+)
+</source>
+{{Database Table Footer}}

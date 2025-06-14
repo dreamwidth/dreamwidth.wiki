@@ -1,0 +1,7 @@
+<includeonly>{{{repo|dw-free}}} changeset '''{{{1}}}''' [https://github.com/dreamwidth/{{{repo|dw-free}}}/commit/{{{1}}}]</includeonly><noinclude>
+Links to a specific changeset
+
+<nowiki>{{changeset|60fa6bc56527}}</nowiki> yields {{changeset|6a3956}}
+
+<nowiki>{{changeset|bf8fd6801a9e|repo=dw-nonfree}}</nowiki> yields {{changeset|8f4412|repo=dw-nonfree}}
+</noinclude>

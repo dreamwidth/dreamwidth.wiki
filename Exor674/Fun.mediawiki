@@ -1,0 +1,6 @@
+{{#ask:[[Kind::Database Relationship]][[To table::!user]]
+|?From table
+|?To table
+|mainlabel=-
+|format=graph
+}}

@@ -1,0 +1,75 @@
+Occasionally, Dreamwidth owners, contractors, and volunteer staff speak at tech conferences and other such things. 
+
+Sometimes those talks are helpful to reference in the future. 
+
+= Conference Presentations = 
+
+[https://www.slideshare.net/dreamwidth Collected slides of many, but not all, Dreamwidth-affiliated presentations] 
+
+
+== 2010 January ==
+* LCA2010 [http://dw-news.dreamwidth.org/16775.html dw_news update], [https://www.slideshare.net/dreamwidth/build-your-own-contributors-one-part-at-a-time Slides: Build Your Own Contributors, One Part At A Time]
+
+
+
+== 2015 June == 
+Timeline: [[Dreamwidth_Timeline#June_2015|Open Source Bridge, Portland, OR, USA]]
+* Staff 
+** <dwuser>sarah</dwuser>
+*** [http://opensourcebridge.org/sessions/1498 Calculating Guilt: Using open-source software in forensic DNA testing] [https://www.youtube.com/watch?v=vOFbPWHhVnM&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=67 Youtube Link]
+** <dwstaff>karzilla</dwstaff> and <dwstaff>fu</dwstaff>
+*** [http://opensourcebridge.org/sessions/1530 How We Learned To Stop Worrying And Love (Or At Least Live With) GitHub] [https://www.youtube.com/watch?v=EWtMEM-cXXQ&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=10 Youtube Link]
+** <dwstaff>denise</dwstaff>
+*** [http://opensourcebridge.org/sessions/1463 When Your Codebase Is Nearly Old Enough To Vote] [https://www.youtube.com/watch?v=wRHAwdHi5HE&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=46 Youtube Link]
+** <dwstaff>misskat</dwstaff>
+*** [http://opensourcebridge.org/sessions/1575 Write It Down: Process Documentation from the Ground Up] [https://www.youtube.com/watch?v=ZEYd-ouH6us&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=65 Youtube Link]
+*** [http://opensourcebridge.org/sessions/1576 From the Inside Out: How Self-Talk Affects Your Community] [https://www.youtube.com/watch?v=C5HE8PiQDoM&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=31 Youtube Link]
+* Non-Staff
+** <dwuser>azurelunatic</dwuser>
+*** [http://opensourcebridge.org/sessions/1532 Community Moderation: you can't always halt a flamewar with one raised eyebrow (but it rarely hurts to try)] [https://www.youtube.com/watch?v=GoSGgPAIoS8&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=50 Youtube Link]
+* Friends
+** Alex Byrne
+*** [http://opensourcebridge.org/sessions/1441 The Public Library As An (Almost) Open Source Institution] [https://www.youtube.com/watch?v=N5Hy4UuQGcY&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=7 Youtube Link]
+** Sumana Harihareswara
+*** [http://opensourcebridge.org/sessions/1433 HTTP Can Do That?!] [https://www.youtube.com/watch?v=mnOlgKSh5R0&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=29 Youtube Link]
+** Frances Hocutt
+*** [http://opensourcebridge.org/sessions/1682 A Developer's-Eye View of API Client Libraries] [https://www.youtube.com/watch?v=AlqL0LV3lG4&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=54 Youtube Link]
+** <dwuser>emceeaich</dwuser>
+*** [http://opensourcebridge.org/sessions/1669 Desigining for Renaming] [https://www.youtube.com/watch?v=WJa_taQh0q8&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=17 Youtube Link]
+** Asheesh Laroia
+*** [http://opensourcebridge.org/sessions/1527 Five years, 1000 students: The story of Open Source Comes to Campus] [https://www.youtube.com/watch?v=niU6bIvvPRM&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=57 Youtube Link]
+*** [http://opensourcebridge.org/sessions/1528 Economics of Volunteer Labor: Three stories from Debian] [https://www.youtube.com/watch?v=3RzYbDtUyXA&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=8 Youtube Link]
+** Jon Pincus
+*** [http://opensourcebridge.org/sessions/1608 Building Diverse Social Networks] [https://www.youtube.com/watch?v=3M_v35HMx80&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=9 Youtube Link]
+** Heidi Waterhouse
+*** [http://opensourcebridge.org/sessions/1449 Cassandra at the Keyboard: Whistleblowing at all scales] [https://www.youtube.com/watch?v=eAPFMTz8ppY&list=PLfwE4lxvXUNmuWwoNBoywOqrBcZZLiV4o&index=43 Youtube Link]
+
+== 2016 June ==
+Timeline: [[Dreamwidth_Timeline#June_2016|Open Source Bridge, Portland, OR, USA]] (unofficial conference)
+
+* Staff
+** <dwstaff>denise</dwstaff>:
+*** [http://opensourcebridge.org/sessions/1702 Hard Problems in Terms of Service Enforcement] & [https://www.dropbox.com/s/c77xcwy9ha7ky72/Hard%20Problems%20in%20ToS%20Enforcement.pdf?dl=0 slides]
+* Et Cetera
+** <dwuser>azurelunatic</dwuser>
+*** [http://opensourcebridge.org/sessions/1831 Yelling As A Service: Adventures in Unofficial QA]
+* Friends
+** Alex Byrne
+*** [http://opensourcebridge.org/sessions/1699 Postcards from the Edge Case: When One Size Doesn't Fit All]
+*** [http://opensourcebridge.org/sessions/1705 Librarians and Open Source: We Need Code, Too!]
+** Frances Hocutt
+*** [http://opensourcebridge.org/sessions/1906 Exit Condition: when to ragequit, raise hell, or duck and cover]
+** Emma Humphries
+*** [http://opensourcebridge.org/sessions/1703 The Folk Knowledge of Bugzilla]
+** Jon Pincus
+*** [http://opensourcebridge.org/sessions/1790 Supporting diversity with a new approach to software]
+
+= Articles/Publications = 
+
+== By Dreamwidth Folks == 
+
+<dwstaff>denise</dwstaff>: [https://storify.com/rahaeli/mavrix Mavrix v LiveJournal: a crash course on DMCA immunity]
+
+== About Dreamwidth == 
+
+2009-12-23 -- [http://www.linuxplanet.com/linuxplanet/reports/6939/1/ LinuxPlanet: Dreamwidth's Diversity is its Strength]
