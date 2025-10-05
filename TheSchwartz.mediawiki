@@ -10,7 +10,7 @@ See [[TheSchwartz Setup]].
 
 The following example queues a pony-feeding job, passing it amounts of hay and oats to use.
 
-<syntaxhighlight lang="perl">
+```perl
 use TheSchwartz;
 my $sclient = LJ::theschwartz(); # LJ::theschwartz( { role => "mass" } ) for very large stables
 die "Can't get TheSchwartz client" unless $sclient;
@@ -18,7 +18,7 @@ my $job = TheSchwartz::Job->new_from_array("DW::Worker::FeedPonies",
                                            [ hay => $hay, oats => $oats ]);
 die "Can't create job" unless $job;
 $sclient->insert($job) or die "Can't queue feeding job";
-</syntaxhighlight>
+```
 
 <code>LJ::theschwartz</code> is defined in [https://github.com/dreamwidth/dw-free/blob/develop/cgi-bin/ljlib.pl cgi-bin/ljlib.pl], so if you're not in web context (command-line program, Gearman worker, TheSchwartz worker, or manual worker), you'll need to <code>use lib "$ENV{LJHOME}/cgi-bin"; require "ljlib.pl";</code> as well.
 
@@ -36,7 +36,7 @@ Use <code>LJ::send_mail</code> from [https://github.com/dreamwidth/dw-free/blob/
 
 The following implements the <code>DW::Worker::FeedPonies</code> worker used in the example above:
 
-<syntaxhighlight lang="perl">
+```perl
 use LJ::Worker::TheSchwartz;
 schwartz_decl( "DW::Worker::FeedPonies" );
 schwartz_work(); # Never returns.
@@ -65,7 +65,7 @@ sub work { # Do the actual work
 
     $job->completed;
 }
-</syntaxhighlight>
+```
 
 You should be able to adapt this to your specific job and data.
 
