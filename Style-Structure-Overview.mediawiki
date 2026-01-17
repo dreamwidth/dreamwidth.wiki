@@ -8,7 +8,7 @@ The graphical structure for the Tabula Rasa style and descendents, including Bas
 
 If you want a more detailed background of the CSS behind Tabula Rasa (with many details relevant for most styles), see [[S2 CSS]].
 
-[[Image:Structure_tabula_rasa_and_descendents.gif|alt=(#canvas(.inner(#header #content(.inner(#primary #secondary #tertiary)‎))#footer))]]
+<img width="400" height="425" alt="image" src="https://github.com/user-attachments/assets/bd973778-b2a8-482a-a97e-9e2d0f1d70a3" alt="(#canvas(.inner(#header #content(.inner(#primary #secondary #tertiary)‎))#footer))" />
 
 === Transmogrified, Skittlish Dreams, Sunday Morning ===
 
