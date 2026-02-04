@@ -2,14 +2,12 @@ Welcome!  This guide is meant to give current and potential Dreamwidth style mak
 
 You might also want to look at the [[S2 Cookbook: Introduction|S2 Cookbook]] or the guide to [[S2 CSS]].
 
-{{:S2 Guide: Table of Contents}}
-- [[S2 Guide: Background|Background]]
-- [[S2 Guide: Style System Overview|Style System Overview]]
-- [[S2 Guide: Customization Area|Customization Area]]
-- [[S2 Guide: Language Tutorial|Language Tutorial]]
-- [[S2 Guide: Core2 Overview|Core2 Overview]]
-- [[S2 Guide: Troubleshooting|Troubleshooting]]
-- [[S2 Guide: Language Reference|Language Reference]]
-- [[S2 Guide: Backend|Backend]]
-- [[S2 Guide: Glossary|Glossary]]
-<noinclude>[[Category: S2 Guide]]</noinclude>
+* [[S2 Guide: Background|Background]]
+* [[S2 Guide: Style System Overview|Style System Overview]]
+* [[S2 Guide: Customization Area|Customization Area]]
+* [[S2 Guide: Language Tutorial|Language Tutorial]]
+* [[S2 Guide: Core2 Overview|Core2 Overview]]
+* [[S2 Guide: Troubleshooting|Troubleshooting]]
+* [[S2 Guide: Language Reference|Language Reference]]
+* [[S2 Guide: Backend|Backend]]
+* [[S2 Guide: Glossary|Glossary]]
