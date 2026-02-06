@@ -84,7 +84,7 @@ Once all of this is done, you're ready to start Apache. Type:
 
 <source lang="bash">start-apache</source>
 
-Your Dreamhack will now appear at http://www.yourusername.hack.dreamwidth.net.
+Your Dreamhack will now appear at https://www.yourusername.dreamwidth.dev
 
 === Hack away! ===
 
