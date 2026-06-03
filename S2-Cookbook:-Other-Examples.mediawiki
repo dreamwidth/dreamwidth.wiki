@@ -1,4 +1,0 @@
-* [[S2 Cookbook: Linking the title on your journal to your main journal page|Linking the title on your journal to your main journal page]]
-* [[S2 Cookbook: Adding custom content to your page head|Adding custom content to your page head]]
-
-[[Category: S2 Cookbook]]

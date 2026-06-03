@@ -1,0 +1,2 @@
+- [Linking the title on your journal to your main journal page](<S2-Cookbook:-Linking-the-title-on-your-journal-to-your-main-journal-page>)
+- [Adding custom content to your page head](<S2-Cookbook:-Adding-custom-content-to-your-page-head>)

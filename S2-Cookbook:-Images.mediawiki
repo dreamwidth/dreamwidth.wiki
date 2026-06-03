@@ -1,3 +1,0 @@
-The main code dealing with images is the [http://www.dreamwidth.org/customize/advanced/layerbrowse?id=core2#class.Image Image] class.
-
-[[Category: S2 Cookbook]]
