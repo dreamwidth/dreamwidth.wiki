@@ -1,7 +1,0 @@
-The system account is (generally?) the first created user account. It is the account from whom all [[Privileges]] flow. The make_system.pl command is key. 
-
-[[Dreamwidth_Scratch_Installation#Populate_database_with_initial_data | This account is created after populating the database, and before texttool]]. 
-
-
-[[Category:Administration]]
-[[Category:Dreamwidth Installation]]

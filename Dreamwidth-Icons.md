@@ -1,0 +1,1 @@
+Fey, do you feel there's a need for an editorial policy on wiki-uploaded Dreamwidth icons that take an overtly negative stance on LJ, given the owners' general stance on trying to avoid LJ-bashing? [Azurelunatic](./User:Azurelunatic) 10:17, 11 May 2009 (UTC)

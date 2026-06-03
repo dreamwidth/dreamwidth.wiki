@@ -1,5 +1,0 @@
-DRAFT 
-
-[http://dw-accessibility.dreamwidth.org/1997.html conversation about avoiding sighted-language when writing documentation and FAQs]
-
-[[Category: Accessibility]]

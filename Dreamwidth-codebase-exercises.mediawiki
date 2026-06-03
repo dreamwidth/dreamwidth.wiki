@@ -1,8 +1,0 @@
-
-* [[Make a simple static page]]
-* [[Make all usernames display backwards]]
-* [[Make a page that displays the users/communities/feeds in a user's network]]
-* [[Add number of subscribers to the Account Stats widget on the home page]]
-
-[[Category: Getting Started]]
-[[Category: Dev Getting Started]]

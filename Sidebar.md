@@ -1,0 +1,23 @@
+- Important Info
+  - mainpage|mainpage
+  - Notable Dreamwidth Reading|About Dreamwidth
+  - Who|Who
+- SEARCH
+- Wiki Navigation
+  - helppage|help
+  - recentchanges-url|recentchanges
+  - randompage-url|randompage
+  - Wiki Tasklist|Wiki Tasklist
+- Main Categories
+  - Category:Getting Started|Getting Started
+  - Category:Development|Development
+  - Category:Styles|Styles
+  - Category:Documentation|Documentation
+  - Category:Dreamwidth.org|Dreamwidth.org
+  - Category:Volunteering|Volunteering
+- TOOLBOX
+- Other Places
+  - IRC|IRC
+  - Dreamwidth Communities|Official Communities
+  - Twitter|Twitter
+  - http://community.livejournal.com/dreamwidth/|LJ Community

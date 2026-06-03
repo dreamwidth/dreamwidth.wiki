@@ -1,0 +1,1 @@
+This page is outdated - all of the information kept here can now be found in the Dreamwidth official community [dw_news](https://dw-news.dreamwidth.org/).  Please keep this page in case someone stumbles across it from somewhere else. - skrshawk
