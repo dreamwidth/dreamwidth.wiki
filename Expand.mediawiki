@@ -1,8 +1,0 @@
-<includeonly><div class="notebox">'''Expand''': {{{text|This page could use some expansion}}}</div> [[Category:Articles Needing Expansion]]</includeonly><noinclude>Use this to mark articles that need expansion, with the "text" parameter containing any specific message.  If the article needs updating instead, use [[Template:Update]].  Example use:
-
- <nowiki>{{Expand}}
-{{Expand|text=Expand note goes here.}}</nowiki>
-
-{{Expand|text=Needs more information about command line variables.}}
-
-[[Category: Templates]]</noinclude>

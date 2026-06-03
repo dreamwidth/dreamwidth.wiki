@@ -1,2 +1,0 @@
-<includeonly>Icons offered: {{{pre text| }}}{{#if: {{{default| }}} | [[site icons default::{{{default}}}]] {{{default text|for basic account}}}. | }} {{#if: {{{paid| }}} | [[site icons paid::{{{paid}}}]] {{{paid text|for paid account}}}. | }} {{#if: {{{max| }}} | [[site icons max::{{{max}}}]] {{{max text|is the maximum possible}}}. | {{#if: {{{paid| }}} | {{#set:site icons max={{{paid}}}}} | {{#set:site icons max={{{default}}}}} }} }}{{{post text| }}}</includeonly><noinclude>
-</noinclude>
