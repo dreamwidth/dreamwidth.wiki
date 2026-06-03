@@ -1,6 +1,6 @@
 This layout is meant to give you a clean testbed to explore S2 examples with.  It gives ONLY the barest basics to get a blank HTML page to load, ensuring your test code is at the forefront of attention.  It is NOT a good start to creating a new layout--it's missing key information a functional layout needs.  For examples about making layouts, please see [S2 Cookbook: Converting a CSS design to a layout](<S2-Cookbook:-Converting-a-CSS-design-to-a-layout>).
 
-To use it, make a new layout layer containing the code below, and then a style that uses that layout.  If you need more information on how to do that, please see [S2 Guide: Style System Overview: Creating and managing layers](<S2_Guide:_Style_System_Overview#creating_and_managing_layers>), as well as the section on creating and managing styles.
+To use it, make a new layout layer containing the code below, and then a style that uses that layout.  If you need more information on how to do that, please see [S2 Guide: Style System Overview: Creating and managing layers](<S2-Guide:-Style-System-Overview#creating-and-managing-layers>), as well as the section on creating and managing styles.
 
 ## S2 Testbed Layout
 ```s2
