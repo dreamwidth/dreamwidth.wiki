@@ -2,8 +2,8 @@
 
 ## The Definition File
 
-This is a <code>.yml</code> file that goes in <code>$LJHOME/api/</code>, with a name and (optionally) sub-folder path that reflects the path it contains. Each file contains one OpenAPI 3.0-compliant Path Item Object. The official spec is available [https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.2.md#pathItemObject here], or you can look at existing definition files to get a sense of how they're laid out. Note the following caveats/gotchas:
-* paths with different path parameters are distinct from each other, even if it's a trailing path parameter (so <code>/users/{username}/icons</code> and <code>/users/{username}/icons/{picid}</code> are different paths)
+This is a `.yml` file that goes in `$LJHOME/api/`, with a name and (optionally) sub-folder path that reflects the path it contains. Each file contains one OpenAPI 3.0-compliant Path Item Object. The official spec is available [here](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.2.md#pathItemObject), or you can look at existing definition files to get a sense of how they're laid out. Note the following caveats/gotchas:
+* paths with different path parameters are distinct from each other, even if it's a trailing path parameter (so `/users/{username}/icons` and `/users/{username}/icons/{picid}` are different paths)
 * only one path per file! Otherwise the router won't know which path to register a handler for.
 * There is no support right now for $refs/external definitions, because the paths are split into multiple files (and it's unlikely there will ever be support)
 * Less common items/syntax may not be supported properly right now (though any esoteric JSON schema items should still validate properly)
@@ -11,7 +11,7 @@ This is a <code>.yml</code> file that goes in <code>$LJHOME/api/</code>, with a 
 
 ## The Handlers File
 
-This is a <code>.pm</code> file that goes in <code>$LJHOME/cgi-bin/Controller/API/REST/</code>, again with a sensible name and subfolder. Here's an example of an extremely simple path, which just returns the character codes for comment screening settings and their meanings:
+This is a `.pm` file that goes in `$LJHOME/cgi-bin/Controller/API/REST/`, again with a sensible name and subfolder. Here's an example of an extremely simple path, which just returns the character codes for comment screening settings and their meanings:
 
 ```perl
 #!/usr/bin/perl
@@ -62,7 +62,7 @@ sub get_screening {
 1;
 ```
 
-The big important line is `<code>DW::Controller::API::REST->path('comments/screening.yaml', 1, {'get' => \&get_screening});</code>` which is in the format `<code>DW::Controller::API::REST->path(definition file path, version number, hashref of method handlers)</code>` or in more human-readable terms, 'create a new path object with the definition found in this file, for this API version, and it supports the following HTTP protocol methods, using these subroutines'. The version number is so that we can support more than one API version at once, to gracefully phase old code out - at the moment, all API handlers should be version 1.
+The big important line is `DW::Controller::API::REST->path('comments/screening.yaml', 1, {'get' => \&get_screening});` which is in the format `DW::Controller::API::REST->path(definition file path, version number, hashref of method handlers)` or in more human-readable terms, 'create a new path object with the definition found in this file, for this API version, and it supports the following HTTP protocol methods, using these subroutines'. The version number is so that we can support more than one API version at once, to gracefully phase old code out - at the moment, all API handlers should be version 1.
 
 The API routing system will handle validating your definition file, registering your path in the global routing table, adding the definition to our API spec, and validating input and output to that spec. The handler methods you write will recieve two items when they're called - first is a Method object, which contains the fuctions rest_error and rest_ok to return responses to the user. rest_ok takes a repsonse, and optionally a content-type and status code - the default content-type is 'application/json' and the default status code is '200' if none are provided. rest_error takes a status code and an optional message. If no message is provided, the handler will look for the description in the definition file and use that, and if that's not provided, it will use a generic error instead.
 
