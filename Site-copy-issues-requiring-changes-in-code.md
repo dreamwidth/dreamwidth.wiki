@@ -18,14 +18,14 @@ Issues that have been migrated to [Bugzilla](Bugzilla).
 - `/community/moderate.bml.choice.bkapprove` and `/community/moderate.bml.choice.bkreject` need killing and replacing with hard-coded values, since they contain only code.
 - `/transfer.bml` -- This has .title twice at the top of the page.  One could be removed?
 - `/edittags.bml.users` needs a username passed to it, so we can change it to "[username](https://username.dreamwidth.org/)'s tags:" for consistency.
-- `/lostinfo.bml.lostpassword.text` has "Dreamwidth" hardcoded into the text, and should probably be changed to `<nowiki>[[sitename]]</nowiki>`.
+- `/lostinfo.bml.lostpassword.text` has "Dreamwidth" hardcoded into the text, and should probably be changed to `[[sitename]]`.
   - Also: `/tools/textmessage.bml.enter.user.text2`
   - Also: `event.user_new_entry.any` ([Zilla 777](http://bugs.dwscoalition.org/show_bug.cgi?id=777))
   - Also: `event.user_new_entry.user` ([Zilla 777](http://bugs.dwscoalition.org/show_bug.cgi?id=777))
 - `http://www.dreamwidth.org/talkpost_do.bml` has the title 'Error' twice -- one could be removed.
 - `poll.error.notvalid` should link to the email confirmation page.
-- `/tools/memories.bml.error.noentries.body` -- This uses "the user" thrice and would be less awkward with `<nowiki>[[user]]</nowiki>` than with "the account" as a replacement.
-- `/tools/textmessage.bml.error.unavailable.notsetup` -- Can "this user" be changed to [[user]]?
+- `/tools/memories.bml.error.noentries.body` -- This uses "the user" thrice and would be less awkward with `[[user]]` than with "the account" as a replacement.
+- `/tools/textmessage.bml.error.unavailable.notsetup` -- Can "this user" be changed to `[[user]]`?
 
 ## Review / Migrate to GHI
 These need to be reviewed for validity, then for entering into GHI.
@@ -41,7 +41,7 @@ These have been looked at and been deemed not to need fixing.
     - that's rather bizarre; it's now fixed.  I suppose disregard everything I said originally!
 - /manage/emailpost.bml.help.text1: it would be helpful if "allowed sender addresses" linked to the place where you manage those.
   - As far as I can see, the only way to get to http://www.dreamwidth.org/manage/emailpost.bml?mode=help is via http://www.dreamwidth.org/manage/emailpost.bml so it seems superfluous to me to be linking back.
-- /lostinfo_do.bml.lostpasswordmail.part3 has "This information was requested on the website from [[remoteip]]." -- can/should it be [[sitename]] rather than "the website"?
+- /lostinfo_do.bml.lostpasswordmail.part3 has "This information was requested on the website from `[[remoteip]]`." -- can/should it be `[[sitename]]` rather than "the website"?
   - Just looking at this, and the context that it's used in, I don't think this needs changing. It's part of an email that has already mentioned the sitename further up.
-- /manage/circle/add.bml.confirm.text1.news could the "it" be replaced something like "[[user]]'s"?"
+- /manage/circle/add.bml.confirm.text1.news could the "it" be replaced something like "`[[user]]`'s"?"
   - We're phasing out news type journals, so there's no point updating this.

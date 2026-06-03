@@ -1,7 +1,7 @@
 Please note that all of these tasks should be completed only in regard to the "[Tabula Rasa](http://www.dreamwidth.org/customize/?layoutid=551&show=)" layout.  Please ensure that you are using this layout when checking the code, wizard, or other aspects of the layout.
 
 ## Available Tasks
-If you are going to assign one of these tasks to yourself, sign your name after it with --~~~~ or <dwuser>USERNAME</dwuser> and move it to the assigned tasks section.
+If you are going to assign one of these tasks to yourself, sign your name after it with --~~~~ or `<dwuser>USERNAME</dwuser>` and move it to the assigned tasks section.
 
 - [S2 CSS: Archive pages ids and classes](./S2-CSS:-Archive-pages-ids-and-classes)  [baggyeyes](https://baggyeyes.dreamwidth.org/)
 - S2 CSS: Archive pages ids and classes - please make a visual representation of how these fit together

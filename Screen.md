@@ -29,7 +29,7 @@ To give screen a command, first type the screen "command key".  By default, it's
 ```
     
 ```
-   d       ''detach'' -- drop out to the shell, but leave your screen session running
+   d       detach -- drop out to the shell, but leave your screen session running
    ?       help
 ```
 
@@ -49,7 +49,7 @@ To enable multiuser mode so that other people can connect to your screen session
 
 ```
    multiuser on 
-   acladd ''<list of users who should be able to connect>''
+   acladd <list of users who should be able to connect>
 ```
 
 So, for instance, on your dreamhack, you might have 
@@ -59,6 +59,6 @@ So, for instance, on your dreamhack, you might have
    acladd dh-mark,dh-rahaeli,dh-afuna
 ```
 
-Then, other users can connect with: `screen -x ''yourusername/sessionname''`, eg
+Then, other users can connect with: `screen -x yourusername/sessionname`, eg
 
     screen -x dh-afuna/styles-hacking

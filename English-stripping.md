@@ -68,7 +68,7 @@ It's possible to have a multi-line string in a **.text** file. Simply replace th
  email.invitecoderequest.accept.body<<
  Your request for invites has been granted. You can view all your invite codes here:
  
-   [[invitesurl]]
+   `[[invitesurl]]`
 
  .
 
@@ -105,7 +105,7 @@ The key thing to note here is that after the multi-language ID, I've put a comma
 
 We're now done for the Perl part of it, and we now need to add the text to the **.text** file. Fortunately, this is a lot easier; when you need to put data in a string, simply refer to its label surrounded by two square brackets. The above string would be represented in the **.text** file as follows:
 
- .invites.send_invite_code=[[username]], send your [[sitename]] invite code:
+ .invites.send_invite_code=`[[username]]`, send your `[[sitename]]` invite code:
 
 We're done. Yay!
 
@@ -122,13 +122,13 @@ $ret .= LJ::Lang::ml( ".inbox.num_msgs",
                );
 ```
 
- .inbox.num_msgs=You have [[num]] message[[plural]] in your inbox.
+ .inbox.num_msgs=You have `[[num]]` message`[[plural]]` in your inbox.
 
 However, this would still be baking English into the source code - not actual English text in this case, but English grammar in the form of singular and plural inflections. Instead, you can use:
 
 `$ret .= LJ::Lang::ml( ".inbox.num_msgs", { num => $num );`
 
- .inbox.num_msgs=You have [[num]] [[?num|message[messages]] in your inbox.
+ .inbox.num_msgs=You have `[[num]]` `[[?num|message[messages]]` in your inbox.
 
 This takes care of applying the rules for English plurals for you, and lets translators (with help from some magic in LiveJournal and Dreamwidth source code) handle it appropriately by just specifying a text string for their language, without having to muck around in the Dreamwidth source code - which is, after all, the goal of the translation system.
 

@@ -30,16 +30,16 @@ For each FAQ, there are currently 5 fields here: category, sort order, question,
 When editing a pre-existing FAQ, there's also a dropdown "select modification level for x" for question, summary and answer. This is to do with the translation system. Since we're not doing any translations, you can safely ignore this.
 
 ## Expansion variables
-Entering anything in [[ ]] below will expand it according to the list below. These come in handy for making FAQs "say the right thing" to users while reading them.
+Entering anything in `[[ ]]` below will expand it according to the list below. These come in handy for making FAQs "say the right thing" to users while reading them.
 
-[[username]] - Replaced with the username of the person viewing the FAQ, or "username" if they aren't logged in.
+`[[username]]` - Replaced with the username of the person viewing the FAQ, or "username" if they aren't logged in.
 
-[[journalurl]] - Replaced with http://[[username]].dreamwidth.org/
+`[[journalurl]]` - Replaced with http://`[[username]]`.dreamwidth.org/
 
-[[journalurl:dw_news]] - Replaced with http://dw-news.dreamwidth.org/ (you can obviously use any other username you want there.)
+`[[journalurl:dw_news]]` - Replaced with http://dw-news.dreamwidth.org/ (you can obviously use any other username you want there.)
 
-[[faqtitle:#]] - Replaced with the title of the FAQ in question, so to link to another FAQ, you can use <a href="lj://faq/#">[[faqtitle:#]]</a>.
+`[[faqtitle:#]]` - Replaced with the title of the FAQ in question, so to link to another FAQ, you can use <a href="lj://faq/#">`[[faqtitle:#]]`</a>.
 
-[[gmlitem:code]] - Replaced with the content of the translation string referenced by "code". You can find the translation string for something on a page by adding ?uselang=debug to a page's URL, and then looking for a ".foo.bar" title where the text would otherwise be. Then, to make the "code" part of this tag, you put a slash and the page name, then the element name, e.g.: /pagename.bml.foo.bar.
+`[[gmlitem:code]]` - Replaced with the content of the translation string referenced by "code". You can find the translation string for something on a page by adding ?uselang=debug to a page's URL, and then looking for a ".foo.bar" title where the text would otherwise be. Then, to make the "code" part of this tag, you put a slash and the page name, then the element name, e.g.: /pagename.bml.foo.bar.
 
-You may want to use gmlitem to refer to stuff that you're writing now that the Site Copy team will edit later (i.e., when referring to the "Mutual Friends" option on /manage/profile; we aren't going to call it that in the final product, but I don't wait to write my FAQ, so I can use [[gmlitem:/manage/profile/index.bml.fn.mutualfriends]], which will say "Mutual Friends" right now, but will change to say whatever we call that option once the translation string is updated.). There are some cases where the heuristic I gave above isn't the right one, in which case you may want to look at this lj_userdoc post on LJ which details how to get the codes in more detail: http://community.livejournal.com/lj_userdoc/699462.html
+You may want to use gmlitem to refer to stuff that you're writing now that the Site Copy team will edit later (i.e., when referring to the "Mutual Friends" option on /manage/profile; we aren't going to call it that in the final product, but I don't wait to write my FAQ, so I can use `[[gmlitem:/manage/profile/index.bml.fn.mutualfriends]]`, which will say "Mutual Friends" right now, but will change to say whatever we call that option once the translation string is updated.). There are some cases where the heuristic I gave above isn't the right one, in which case you may want to look at this lj_userdoc post on LJ which details how to get the codes in more detail: http://community.livejournal.com/lj_userdoc/699462.html

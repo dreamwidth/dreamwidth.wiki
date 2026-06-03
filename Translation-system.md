@@ -8,7 +8,7 @@ The translation system is a shambling fetid horror of the deep. We're sorry. Ver
 - You will notice that the bottom left frame will load a list of all the strings to be edited; first, those specific to a page and then general strings.  They are listed alphabetically with ten to each page.
 - Look for the page containing the strings for the part of the site you want to edit and select it.  You'll be able to find the strings by matching them up to what you see on the page with ?uselang=debug appended to the URL.
 - Check the "Edit text" box for each string you want to update, and edit the text in the text field.
-- Any text in [[brackets]] is referencing a variable generated in the backend. Don't change these.
+- Any text in `[[brackets]]` is referencing a variable generated in the backend. Don't change these.
 - Check the box labelled "updated" for each string you edit if you've rewritten it or checked that it doesn't need rewriting, or "proofed" if you've proof-read it.  This is so that the rest of the Site Copy Team can find strings that haven't yet been updated, and proof readers can find the strings that need proofing.
 - When you're done, click save at the bottom of the work area.
 - When everything has been both updated and proof-read, we're done!

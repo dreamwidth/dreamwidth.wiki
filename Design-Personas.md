@@ -1,4 +1,4 @@
-{{Design Links}} These are the four use cases that we suspect will be most common on Dreamwidth, based on our experience with LJ and our concept of who we think is going to be using DW. We'll be revisiting these use cases after the first year of public availability, to see whether how people are actually using the site bears any resemblance to how we think people are going to be using the site. We may also come back and add to them, although we'd ideally like to keep it simple (no more than five).
+These are the four use cases that we suspect will be most common on Dreamwidth, based on our experience with LJ and our concept of who we think is going to be using DW. We'll be revisiting these use cases after the first year of public availability, to see whether how people are actually using the site bears any resemblance to how we think people are going to be using the site. We may also come back and add to them, although we'd ideally like to keep it simple (no more than five).
 
 Until that time, though, we'll be using these use cases to design new features and plan updates to the old ones. The ideal change (or new feature) will:
 

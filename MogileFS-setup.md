@@ -1,5 +1,4 @@
-'''Note:  This page is deprecated. Dreamwidth now uses [BlobStore](BlobStore) for stuff. [No new code that requires MogileFS will be accepted as of 2017](http://dw-dev.dreamwidth.org/195174.html). 
-'''
+**Note:  This page is deprecated. Dreamwidth now uses [BlobStore](BlobStore) for stuff. [No new code that requires MogileFS will be accepted as of 2017](http://dw-dev.dreamwidth.org/195174.html).**
 
 When it wasn't deprecated, it was still a draft. Much of this information was pulled from [the MogileFS Wiki](http://mogilefs.pbwiki.com/HowTo) combined with the INSTALL.txt instructions from the mogilefs source.
 

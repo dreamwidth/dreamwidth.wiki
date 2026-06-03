@@ -2,19 +2,19 @@
 The variables below can be used in FAQ summary text and FAQ answer text. Those that refer to translatable items all use the correct language by default, so you can leave them unchanged in your translation and the right thing will happen.
 
 ## Journal variables
-- **[[username]]** will be replaced by the viewing user's username. If the user isn't logged in, then it will be replaced by *username*.
-- **[[journalurl]]** will be replaced by the viewing user's journal URL. If the user isn't logged in, then it will be replaced by *http://username.livejournal.com*. In both cases, the URL will be autolinkified unless it's inside an &lt;a&gt; tag or wrapped within &lt;lj-raw&gt;&lt;/lj-raw&gt;.
-- **[[journalurl:*username*]]** will be replaced by the journal URL of that username.
+- **`[[username]]`** will be replaced by the viewing user's username. If the user isn't logged in, then it will be replaced by *username*.
+- **`[[journalurl]]`** will be replaced by the viewing user's journal URL. If the user isn't logged in, then it will be replaced by *http://username.livejournal.com*. In both cases, the URL will be autolinkified unless it's inside an &lt;a&gt; tag or wrapped within &lt;lj-raw&gt;&lt;/lj-raw&gt;.
+- **`[[journalurl:*username*]]`** will be replaced by the journal URL of that username.
 
 ## FAQ variables
-- **[[faqtitle:*FAQ#*]]** will be replaced by the title of the FAQ with that number *in the translation that the user is using*.
+- **`[[faqtitle:*FAQ#*]]`** will be replaced by the title of the FAQ with that number *in the translation that the user is using*.
 
 ## UI variables
 ### Variables
-- **[[gmlitem:*itemcode*]]**: replaced with the translation string in the user's language for *itemcode*, in the general domain (see below).
-- **[[wmlitem:*itemcode*]]**: same as above, but for the widget domain (see below).
-- **[[fmlitem:*FAQ#*.1question]]**: like [[faqtitle:*FAQ#*]], except that searching the FAQs will return occurences of the search term in [[fmlitem:*FAQ#*.1question]] but not in [[faqtitle:*FAQ#*]].
-- **[[fmlitem:*FAQ#*.2answer]]** and **[[fmlitem:*FAQ#*.3summary]]**: like [[fmlitem:*FAQ#*.1question]], except that they refer to the FAQ answer or summary, not the question.
+- **`[[gmlitem:*itemcode*]]`**: replaced with the translation string in the user's language for *itemcode*, in the general domain (see below).
+- **`[[wmlitem:*itemcode*]]`**: same as above, but for the widget domain (see below).
+- **`[[fmlitem:*FAQ#*.1question]]`**: like `[[faqtitle:*FAQ#*]]`, except that searching the FAQs will return occurences of the search term in `[[fmlitem:*FAQ#*.1question]]` but not in `[[faqtitle:*FAQ#*]]`.
+- **`[[fmlitem:*FAQ#*.2answer]]`** and **`[[fmlitem:*FAQ#*.3summary]]`**: like `[[fmlitem:*FAQ#*.1question]]`, except that they refer to the FAQ answer or summary, not the question.
 
 ### Finding out the item code and whether to use gmlitem or wmlitem
 There are two ways to figure out which item code you want and whether you should use gmlitem or wmlitem, depending on whether you have translate privs or not.

@@ -1,4 +1,4 @@
-{{template:deletion}}
+> 🗑️ **Proposed for deletion.**
 
 The copy editing team is:
 
