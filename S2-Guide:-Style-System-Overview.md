@@ -115,7 +115,7 @@ Clicking the "Edit" button next to any layer on the [layer list](http://www.drea
 
 The sidebar will help you navigate through your code; it lists property groups or functions present, and clicking on one will take you to that position in your code.
 
-In order to save your layer, click on Save &amp; Compile at the top.  Only valid code will save--if you have syntax errors in your code, it will give you an error.  The [Troubleshooting](<S2-Guide:-Troubleshooting>) page might give you some advice on how to fix it.
+In order to save your layer, click on Save &amp; Compile at the top.  Only valid code will save--if you have syntax errors in your code, it will give you an error.  The [Troubleshooting](./S2-Guide:-Troubleshooting) page might give you some advice on how to fix it.
 
 # Creating and managing styles
 ## Managing styles

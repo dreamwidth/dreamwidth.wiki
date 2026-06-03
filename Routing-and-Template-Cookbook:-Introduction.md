@@ -1,6 +1,7 @@
 This cookbook seeks to provide useful examples on how to create routers, handlers, and templates for the Dreamwidth codebase.
 
-[Routing and Template Cookbook: Table of Contents](<Routing-and-Template-Cookbook:-Table-of-Contents>)
+---
+*See [Routing and Template Cookbook: Table of Contents](./Routing-and-Template-Cookbook:-Table-of-Contents).*
 
 # References
 - [Template Toolkit Documentation](http://template-toolkit.org/docs/index.html)

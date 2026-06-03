@@ -23,8 +23,8 @@ print $fruits{"grape"};
 ## Cycle through all the items of an array or associative array
 Please see the recipes:
 
-- [Cycle through every member of an array](<S2-Cookbook:-Logic-and-Flow-Control#cycle-through-every-member-of-an-array>)
-- [Cycle through every member of an associative array](<S2-Cookbook:-Logic-and-Flow-Control#cycle-through-every-member-of-an-associative-array>)
+- [Cycle through every member of an array](./S2-Cookbook:-Logic-and-Flow-Control#cycle-through-every-member-of-an-array)
+- [Cycle through every member of an associative array](./S2-Cookbook:-Logic-and-Flow-Control#cycle-through-every-member-of-an-associative-array)
 
 ## Get the number of items in an array or associative array
 Use the `size` keyword:

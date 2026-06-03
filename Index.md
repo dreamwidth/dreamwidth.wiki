@@ -9,7 +9,7 @@ out of date? This page is edited by hand — please add it.
 - [Compatible Clients](Compatible-clients)
 - [Notable Dreamwidth Reading](Notable-Dreamwidth-Reading)
 - [Advocacy](Advocacy)
-- [Dreamwidth.org FAQ](<Dreamwidth.org:-FAQ>)
+- [Dreamwidth.org FAQ](./Dreamwidth.org:-FAQ)
 
 ## For Volunteers
 - [Guide to Happy and Effective Volunteering](Guide-to-happy-and-effective-volunteering)
@@ -23,7 +23,7 @@ out of date? This page is edited by hand — please add it.
 - **Set up an environment:** [Dreamhack Getting Started](Dreamhack-Getting-Started) · [Install the Code](Dreamwidth-Installation)
 - [Git How-To](Git-How-To) · [Cheat Sheet](Cheat-Sheet) · [Finding Things in the Code](Dev-Finding-Things) · [Dev Maintenance](Dev-Maintenance)
 - [WTF Backend](WTF-Backend) · [Workers](Workers)
-- **Styles & Themes:** [S2 Style System Overview](<S2-Guide:-Style-System-Overview>) · [S2 Language Tutorial](<S2-Guide:-Language-Tutorial>) · [Patching Styles & Themes](<Newbie-Guide:-How-to-Patch-Styles-and-Themes>) · [Mood Themes](Mood-Themes)
+- **Styles & Themes:** [S2 Style System Overview](./S2-Guide:-Style-System-Overview) · [S2 Language Tutorial](./S2-Guide:-Language-Tutorial) · [Patching Styles & Themes](./Newbie-Guide:-How-to-Patch-Styles-and-Themes) · [Mood Themes](Mood-Themes)
 
 ## Project & Governance
 - [Operating Agreement](Operating-Agreement)

@@ -5,7 +5,7 @@ This describes the basic workflow for translating a BML file into the new Templa
 Your new view/controller won't work if the BML file is still present.  Because you'll need to reference the BML file during coding, it is easiest to move the BML file out of the way somewhere--into a specific directory you have for that purpose, or renamed to have old at the end of the name, etc.
 
 ## Set up the routing, controller and view
-Using instructions in the [Basic routing, handlers, and templates](<Routing-and-Template-Cookbook:-Basic-routing,-handlers,-and-templates>), set up an equivalent routing URL, a controller handler function, and a view template to the old BML page.
+Using instructions in the [Basic routing, handlers, and templates](./Routing-and-Template-Cookbook:-Basic-routing,-handlers,-and-templates), set up an equivalent routing URL, a controller handler function, and a view template to the old BML page.
 
 Remember to restart apache whenever you make any changes to Perl files in order for those changes to show up on the server!
 

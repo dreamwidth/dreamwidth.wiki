@@ -32,8 +32,8 @@ Anywhere a bracket set is announced to pinpoint a character in the code (example
 
 Do you think it would be worthwhile to add a section on the error you get when you use $ in front of a variable name in the line declaring it? This is a mistake I make when I've been using other languages a lot and then switch back to S2.
 
-[Murklins](<User:Murklins>) 17:32, 18 June 2010 (UTC)
+[Murklins](./User:Murklins) 17:32, 18 June 2010 (UTC)
 
-> Thank you for your suggestions!  I have tried implementing them all by now, I think. --[Foxfirefey](<User:Foxfirefey>) 23:17, 19 June 2010 (UTC)
+> Thank you for your suggestions!  I have tried implementing them all by now, I think. --[Foxfirefey](./User:Foxfirefey) 23:17, 19 June 2010 (UTC)
 
-> Glad to help out. I made a few minor edits as I read through it, hope that's cool! --[Murklins](<User:Murklins>) 05:38, 20 June 2010 (UTC)
+> Glad to help out. I made a few minor edits as I read through it, hope that's cool! --[Murklins](./User:Murklins) 05:38, 20 June 2010 (UTC)

@@ -17,10 +17,10 @@ Will print out:
  I am a quick brown fox.
  -----------------------
 
---[Murklins](<User:Murklins>) 05:53, 2 July 2010 (UTC)
+--[Murklins](./User:Murklins) 05:53, 2 July 2010 (UTC)
 
-> Oh, and while I'm here talking to myself, might be a good idea to add a really basic "Concatenating two strings together" section near the beginning of this category, just to illustrate the use of the + sign in the context of strings. --[Murklins](<User:Murklins>) 06:30, 2 July 2010 (UTC)
+> Oh, and while I'm here talking to myself, might be a good idea to add a really basic "Concatenating two strings together" section near the beginning of this category, just to illustrate the use of the + sign in the context of strings. --[Murklins](./User:Murklins) 06:30, 2 July 2010 (UTC)
 
-> I totally agree with all of the above!  --[Foxfirefey](<User:Foxfirefey>) 21:32, 4 July 2010 (UTC)
+> I totally agree with all of the above!  --[Foxfirefey](./User:Foxfirefey) 21:32, 4 July 2010 (UTC)
 
-> Changes made! --[Murklins](<User:Murklins>) 22:24, 9 July 2010 (UTC)
+> Changes made! --[Murklins](./User:Murklins) 22:24, 9 July 2010 (UTC)
