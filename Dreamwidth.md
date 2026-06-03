@@ -1,9 +1,16 @@
-Dreamwidth is run by [site owner::mark@dreamwidth:staff](./site-owner::mark@dreamwidth:staff) and [site owner::denise@dreamwidth:staff](./site-owner::denise@dreamwidth:staff).
+Dreamwidth is run by [Mark](https://mark.dreamwidth.org/) and [Denise](https://denise.dreamwidth.org/).
 
 ## Features
-- Information last updated: [site information updated::October, 29 2009](./site-information-updated::October,-29-2009)
-{{Site dreamwidth-based data limits}}
-- Uses the [site codebase::Dreamwidth](./site-codebase::Dreamwidth) codebase.
-- {{site icons offered|default=15|paid=100|max=250|default text=for free accounts|max text=for premium accounts}}
-- Free account creation requires [site free account creation::invite code](./site-free-account-creation::invite-code).
-- Yearly paid account costs anywhere from [site paid account low::$35.00](./site-paid-account-low::$35.00) to [site paid account high::$50.00](./site-paid-account-high::$50.00)
+
+*Information last updated: October 29, 2009 — some values may now be out of date.*
+
+- Uses the Dreamwidth codebase.
+- Userpics: 15 for free accounts, 100 for paid accounts, 250 for premium accounts.
+- Free account creation requires an invite code.
+- Yearly paid accounts cost anywhere from $35.00 to $50.00.
+
+### Default data limits
+
+- Username length: 25 characters
+- Entry length: 300,000 characters
+- Comment length: 16,000 characters
